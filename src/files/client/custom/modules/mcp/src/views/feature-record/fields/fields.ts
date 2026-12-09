@@ -201,13 +201,7 @@ export default class FeatureRecordFieldsFieldView extends BaseFieldView<{
         this.model.onChange({
             attributes: ['entityType'],
             owner: this,
-            callback: () => {
-                if (!this.isRendered()) {
-                    return;
-                }
-
-                this.reRender();
-            },
+            callback: () => this.reRender(),
         });
     }
 
