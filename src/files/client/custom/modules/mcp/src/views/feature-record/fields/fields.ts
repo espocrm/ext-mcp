@@ -32,6 +32,7 @@ import Model from 'model';
 import View from 'view';
 import TextFieldView from 'views/fields/text';
 import ArrayFieldAdd from 'views/modals/array-field-add';
+import type FeatureDataModel from 'modules/mcp/models/other/feature-data';
 
 interface ItemSchema {
     name: string;
@@ -42,7 +43,7 @@ interface ItemSchema {
  * Also used for links.
  */
 export default class FeatureRecordFieldsFieldView extends BaseFieldView<{
-    model: Model<Record<string, any> & {
+    model: FeatureDataModel<Record<string, any> & {
         entityType: string | null,
     }>
 }> {
