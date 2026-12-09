@@ -6,6 +6,7 @@
     ],
     "relationshipPanels": {
         "features": {
+            "view": "modules/mcp/views/endpoint/record/panels/features",
             "filterList": [
                 "all",
                 "active"
