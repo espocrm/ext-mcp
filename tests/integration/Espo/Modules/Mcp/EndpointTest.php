@@ -2136,6 +2136,76 @@ class EndpointTest extends BaseTestCase
     }
 
     /**
+     * @noinspection PhpUnhandledExceptionInspection
+     */
+    public function testNonExistentFieldSkipped(): void
+    {
+        $this->configureApp();
+
+        $team = $this->createTeam();
+        $apiUser = $this->createApiUser(team: $team);
+
+        $endpoint = $this->createEndpoint($apiUser);
+
+        $em = $this->getEntityManager();
+
+        $em->saveEntity(
+            $em->getRDBRepositoryByClass(Feature::class)->getNew()
+                ->setType(FindData::TYPE)
+                ->setData(
+                    new FindData(
+                        entityType: Account::ENTITY_TYPE,
+                        textFilter: false,
+                        selectFields: [
+                            new FindData\Field(Field::NAME),
+                            new FindData\Field('cNonExistentSelect'),
+                        ],
+                        primaryFilters: [],
+                        boolFilters: [],
+                        filterFields: [
+                            new FindData\Field(Field::NAME),
+                            new FindData\Field('cNonExistentFilter'),
+                        ],
+                    )
+                )
+                ->setEndpoint($endpoint)
+        );
+
+        $this->authenticate(
+            method: ApiKey::NAME,
+            request: $this->createEntryRequest(
+                method: Method::SERVER_DISCOVER,
+                slug: 'test',
+                jsonrpc: '1.0',
+            ),
+        );
+
+        $apiAction = $this->getInjectableFactory()->create(PostEntry::class);
+
+        $response = $apiAction->process(
+            $this->createEntryRequest(
+                method: Method::TOOLS_LIST,
+                slug: 'test',
+                id: 1,
+            )
+        );
+
+        $body = Json::decode($response->getBody());
+
+        $this->assertObjectNotHasProperty('error', $body);
+
+        $tool = array_find($body->result->tools, fn ($it) => $it->name === self::composeToolName('Find', 'Account'));
+
+        $this->assertNotNull($tool);
+
+        $toolJson = Json::encode($tool);
+
+        $this->assertStringContainsString(Field::NAME, $toolJson);
+        $this->assertStringNotContainsString('cNonExistentSelect', $toolJson);
+        $this->assertStringNotContainsString('cNonExistentFilter', $toolJson);
+    }
+
+    /**
      * Arguments not matching the tool input schema are returned as a tool execution error,
      * not as a JSON-RPC protocol error.
      *

@@ -29,8 +29,11 @@
 
 namespace Espo\Modules\Mcp\Tools\Feature\Utils;
 
+use Espo\Core\Utils\Log;
 use Espo\Core\Utils\Metadata;
 use Espo\Modules\Mcp\Tools\Feature\Features\Find\FindData\Field;
+use Espo\ORM\Defs;
+use Espo\ORM\Name\Attribute;
 
 class GeneralFieldProvider
 {
@@ -42,6 +45,8 @@ class GeneralFieldProvider
 
     public function __construct(
         private Metadata $metadata,
+        private Defs $defs,
+        private Log $log,
     ) {}
 
     /**
@@ -54,6 +59,12 @@ class GeneralFieldProvider
 
         $fields = array_filter($fields, function ($it) use ($entityType, $action) {
             $field = $it->name;
+
+            if (!$this->fieldExists($entityType, $field)) {
+                $this->logMissingField($entityType, $field);
+
+                return false;
+            }
 
             return $this->metadata->get("mcpDefs.$entityType.fields.$field.$action") !== false;
         });
@@ -119,5 +130,20 @@ class GeneralFieldProvider
             array_map(fn ($it) => new Field($it), $mandatory),
             $fields,
         );
+    }
+
+    private function fieldExists(string $entityType, string $field): bool
+    {
+        return
+            $field === Attribute::ID ||
+            $this->defs->tryGetEntity($entityType)?->hasField($field);
+    }
+
+    private function logMissingField(string $entityType, string $field): void
+    {
+        $this->log->warning("Non-existent field '{entityType}.{field}' in MCP feature, skipped.", [
+            'entityType' => $entityType,
+            'field' => $field,
+        ]);
     }
 }
