@@ -33,6 +33,25 @@ import View from 'view';
 import TextFieldView from 'views/fields/text';
 import ArrayFieldAdd from 'views/modals/array-field-add';
 import type FeatureDataModel from 'modules/mcp/models/other/feature-data';
+import SchemaUtil from 'modules/mcp/helpers/schema-util';
+
+type McpAction = 'filter' | 'select' | 'read' | 'create' | 'update';
+
+const MCP_ACTION_MAP: Record<string, Record<string, McpAction>> = {
+    Find: {
+        selectFields: 'select',
+        filterFields: 'filter',
+    },
+    Read: {
+        selectFields: 'read',
+    },
+    Create: {
+        writeFields: 'create',
+    },
+    Update: {
+        writeFields: 'update',
+    },
+};
 
 interface ItemSchema {
     name: string;
@@ -58,6 +77,21 @@ export default class FeatureRecordFieldsFieldView extends BaseFieldView<{
             </table>
         {{/if}}
 
+        {{#if isSet}}
+            {{#if mandatoryText}}
+                <div
+                    class="text-soft small margin-top-sm"
+                    data-role="mandatory-fields"
+                >
+                    <div
+                        class="text-muted"
+                        style="user-select: none;"
+                    >{{translate 'alwaysIncluded' category='strings' scope='McpFeature'}}</div>
+                    <div class="text-soft">{{mandatoryText}}</div>
+                </div>
+            {{/if}}
+        {{/if}}
+
         {{#unless items.length}}
             {{#if isSet}}
                 <span class="none-value">{{translate 'None'}}</span>
@@ -80,6 +114,19 @@ export default class FeatureRecordFieldsFieldView extends BaseFieldView<{
                 title="{{translate 'Add'}}"
             ><span class="fas fa-plus"></span></button>
         </div>
+
+        {{#if mandatoryText}}
+            <div
+                class="text-soft small margin-top-sm"
+                data-role="mandatory-fields"
+            >
+                <div
+                    class="text-muted"
+                    style="user-select: none;"
+                >{{translate 'alwaysIncluded' category='strings' scope='McpFeature'}}</div>
+                <div class="text-soft">{{mandatoryText}}</div>
+            </div>
+        {{/if}}
     `
 
     protected markRequired: boolean = false
@@ -103,7 +150,37 @@ export default class FeatureRecordFieldsFieldView extends BaseFieldView<{
                 name: m.attributes.name,
                 key: this.getItemKey(m),
             })),
+            mandatoryText: this.getMandatoryText(),
         };
+    }
+
+    private getMcpAction(): McpAction | null {
+        const type = this.model.featureModel?.attributes.type;
+
+        if (!type) {
+            return null;
+        }
+
+        return MCP_ACTION_MAP[type]?.[this.name] ?? null;
+    }
+
+    private getMandatoryText(): string | null {
+        const action = this.getMcpAction();
+        const entityType = this.model.attributes.entityType;
+
+        if (!action || !entityType) {
+            return null;
+        }
+
+        const fields = new SchemaUtil().getMandatoryFeatureFields({entityType, type: action});
+
+        if (!fields.length) {
+            return null;
+        }
+
+        return fields
+            .map(field => this.translate(field, this.translationCategory, entityType))
+            .join(', ');
     }
 
     private getItemKey(model: Model<ItemSchema>): string {
@@ -120,6 +197,18 @@ export default class FeatureRecordFieldsFieldView extends BaseFieldView<{
 
         this.validations.push(() => this.validateItems());
         this.validations.push(() => this.validateRequired());
+
+        this.model.onChange({
+            attributes: ['entityType'],
+            owner: this,
+            callback: () => {
+                if (!this.isRendered()) {
+                    return;
+                }
+
+                this.reRender();
+            },
+        });
     }
 
     private validateItems(): boolean {

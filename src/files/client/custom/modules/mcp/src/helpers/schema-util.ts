@@ -78,6 +78,32 @@ export default class SchemaUtil {
         });
     }
 
+    getMandatoryFeatureFields(options: {
+        entityType: string,
+        type: 'filter' | 'select' | 'read' | 'create' | 'update',
+    }): string[] {
+
+        const entityType = options.entityType;
+        const type = options.type;
+
+        const fieldsDefs = this.metadata.get(`mcpDefs.${entityType}.fields`, {}) as
+            Record<string, {mandatory?: boolean} & Record<string, unknown>>;
+
+        return Object.keys(fieldsDefs).filter(field => {
+            if (
+                !this.metadata.get(`entityDefs.${entityType}.fields.${field}`) ||
+                this.metadata.get(`entityDefs.${entityType}.fields.${field}.disabled`)
+            ) {
+                return false;
+            }
+
+            const defs = fieldsDefs[field] ?? {};
+            const level = defs[type];
+
+            return (defs.mandatory === true && level !== false) || level === 'mandatory';
+        });
+    }
+
     getFeatureLinks(options: {entityType: string}): string[] {
         const entityType = options.entityType;
 

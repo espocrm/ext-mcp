@@ -42,6 +42,9 @@
     "messages": {
         "featureAlreadyExists": "The same feature already exists in the endpoint."
     },
+    "strings": {
+        "alwaysIncluded": "Always included"
+    },
     "tooltips": {
         "createPostEntityTypes": "Specify the entity types in which the client can create stream posts.",
         "recordStreamEntityTypes": "Specify the entity types whose stream entries the client can view.",
