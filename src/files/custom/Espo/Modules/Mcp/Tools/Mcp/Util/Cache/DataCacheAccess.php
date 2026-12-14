@@ -48,27 +48,17 @@ class DataCacheAccess
 
     private ?string $key = null;
 
-    /** @var (Closure(): T)|null  */
-    private ?Closure $loader = null;
-
-    /** @var (Closure(T): bool)|null  */
-    private ?Closure $validityChecker = null;
-
     public function __construct(
         private DataCache $dataCache,
         private SystemConfig $systemConfig,
         private Log $log,
     ) {}
 
-    /**
-     * @param Closure(): T $loader
-     * @param (Closure(T): bool)|null $validityChecker
-     */
-    public function init(string $key, Closure $loader, ?Closure $validityChecker = null): void
+
+    public function init(string $key): void
     {
         $this->key = $key;
-        $this->loader = $loader;
-        $this->validityChecker = $validityChecker;
+
 
         $this->data = null;
     }
@@ -79,11 +69,13 @@ class DataCacheAccess
     }
 
     /**
+     * @param Closure(): T $loader
+     * @param (Closure(T): bool)|null $validityChecker
      * @return T
      */
-    public function get(): mixed
+    public function get(Closure $loader, ?Closure $validityChecker = null): mixed
     {
-        if ($this->data && $this->validityChecker && !($this->validityChecker)($this->data)) {
+        if ($this->data && $validityChecker && !($validityChecker)($this->data)) {
             $this->data = null;
         }
 
@@ -92,14 +84,13 @@ class DataCacheAccess
         }
 
         $key = $this->key;
-        $loader = $this->loader;
 
-        if (!$key || !$loader) {
+        if (!$key) {
             throw new LogicException("Not initialized.");
         }
 
         if ($this->systemConfig->useCache() && $this->dataCache->has($key)) {
-            $this->loadFromCache();
+            $this->loadFromCache($validityChecker);
         }
 
         if ($this->data === null) {
@@ -117,7 +108,7 @@ class DataCacheAccess
         return $this->data;
     }
 
-    private function loadFromCache(): void
+    private function loadFromCache(?Closure $validityChecker): void
     {
         $key = $this->key ?? throw new LogicException();
 
@@ -150,7 +141,7 @@ class DataCacheAccess
 
         /** @var T $data */
 
-        if ($this->validityChecker && !($this->validityChecker)($data)) {
+        if ($validityChecker && !$validityChecker($data)) {
             $this->data = null;
 
             return;

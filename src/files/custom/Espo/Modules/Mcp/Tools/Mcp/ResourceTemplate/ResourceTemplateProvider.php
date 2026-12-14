@@ -49,7 +49,6 @@ class ResourceTemplateProvider
     ) {
         $this->dataCacheAccess->init(
             key: $this->cacheKeyProvider->get(),
-            loader: fn () => $this->load(),
         );
     }
 
@@ -58,7 +57,9 @@ class ResourceTemplateProvider
      */
     public function getAll(): array
     {
-        return $this->dataCacheAccess->get();
+        return $this->dataCacheAccess->get(
+            loader: fn () => $this->load(),
+        );
     }
 
     /**

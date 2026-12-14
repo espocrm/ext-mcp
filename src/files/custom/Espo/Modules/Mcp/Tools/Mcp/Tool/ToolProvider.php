@@ -58,28 +58,6 @@ class ToolProvider
     ) {
         $this->dataCacheAccess->init(
             key: $this->cacheKeyProvider->get(),
-            loader: function () {
-                $tools = [];
-
-                foreach ($this->endpoint->getFeatures() as $feature) {
-                    if (!$feature->isActive()) {
-                        continue;
-                    }
-
-                    $tool = $this->getForFeature($feature);
-
-                    if (!$tool) {
-                        continue;
-                    }
-
-                    $tools[] = new ToolEnvelope(
-                        tool: $tool,
-                        featureId: $feature->getId(),
-                    );
-                }
-
-                return $tools;
-            },
         );
     }
 
@@ -121,7 +99,30 @@ class ToolProvider
      */
     private function getEnvelopeAll(): array
     {
-        return $this->dataCacheAccess->get();
+        return $this->dataCacheAccess->get(
+            loader: function () {
+                $tools = [];
+
+                foreach ($this->endpoint->getFeatures() as $feature) {
+                    if (!$feature->isActive()) {
+                        continue;
+                    }
+
+                    $tool = $this->getForFeature($feature);
+
+                    if (!$tool) {
+                        continue;
+                    }
+
+                    $tools[] = new ToolEnvelope(
+                        tool: $tool,
+                        featureId: $feature->getId(),
+                    );
+                }
+
+                return $tools;
+            },
+        );
     }
 
     /**
