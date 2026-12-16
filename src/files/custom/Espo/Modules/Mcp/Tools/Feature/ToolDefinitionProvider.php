@@ -39,6 +39,8 @@ use Espo\Modules\Mcp\Tools\Mcp\Schema\Tool\Tool;
 interface ToolDefinitionProvider
 {
     /**
+     * The tool name must be the feature type or start with the feature type followed by `_`.
+     *
      * @param TData $data
      * @throws UnsupportedFeatureValue
      * @throws NoUserAccess

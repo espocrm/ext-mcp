@@ -55,6 +55,7 @@ class ToolProvider
         private ToolDefinitionProviderFactory $toolSchemaProviderFactory,
         private DataCacheAccess $dataCacheAccess,
         private CacheKeyProvider $cacheKeyProvider,
+        private MetadataProvider $metadataProvider,
     ) {
         $this->dataCacheAccess->init(
             key: $this->cacheKeyProvider->get(),
@@ -108,16 +109,9 @@ class ToolProvider
                         continue;
                     }
 
-                    $tool = $this->getForFeature($feature);
+                    $featureTools = $this->getForFeature($feature);
 
-                    if (!$tool) {
-                        continue;
-                    }
-
-                    $tools[] = new ToolEnvelope(
-                        tool: $tool,
-                        featureId: $feature->getId(),
-                    );
+                    array_push($tools, ...$featureTools);
                 }
 
                 return $tools;
@@ -126,9 +120,10 @@ class ToolProvider
     }
 
     /**
+     * @return ToolEnvelope[]
      * @throws InternalError
      */
-    private function getForFeature(Feature $feature): ?Tool
+    private function getForFeature(Feature $feature): array
     {
         try {
             $data = $this->dataFactory->createForFeature($feature);
@@ -136,24 +131,105 @@ class ToolProvider
             throw new InternalError("Could not create data object.", previous: $e);
         }
 
-        try {
-            $provider = $this->toolSchemaProviderFactory->create($feature->getType());
-        } catch (UnsupportedType $e) {
-            throw new InternalError("Could not create tool schema provider.", previous: $e);
+        $providerItems = $this->createProviders($feature);
+
+        $envelopes = [];
+
+        foreach ($providerItems as $item) {
+            try {
+                $tool = $item->provider->get($data);
+            } catch (UnsupportedFeatureValue $e) {
+                throw new InternalError("Unsupported feature value.", previous: $e);
+            } catch (NoUserAccess) {
+                continue;
+            }
+
+            $envelopes[] = new ToolEnvelope(
+                tool: $tool,
+                featureId: $feature->getId(),
+                subName: $item->subName,
+            );
         }
 
-        try {
-            $tool = $provider->get($data);
-        } catch (UnsupportedFeatureValue $e) {
-            throw new InternalError("Unsupported feature value.", previous: $e);
-        } catch (NoUserAccess) {
-            return null;
+        $type = $feature->getType();
+
+        $names = [];
+
+        foreach ($envelopes as $envelope) {
+            $tool = $envelope->tool;
+
+            if (strlen($tool->name) > self::NAME_MAX_LENGTH) {
+                throw new InternalError("Tool `$tool->name` name length should be not longer than 64 characters.");
+            }
+
+            if ($tool->name !== $type && !str_starts_with($tool->name, $type . '_')) {
+                throw new InternalError("Tool `$tool->name` name must be `$type` or start with `{$type}_`.");
+            }
+
+            if (array_key_exists($tool->name, $names)) {
+                throw new InternalError("Tool `$tool->name` has a duplicate. Set a different name.");
+            }
+
+            $names[$tool->name] = true;
         }
 
-        if (strlen($tool->name) > self::NAME_MAX_LENGTH) {
-            throw new InternalError("Tool `$tool->name` name length should be not longer than 64 characters.");
+        return $envelopes;
+    }
+
+    /**
+     * @return ProviderEnvelope[]
+     * @throws InternalError
+     */
+    private function createProviders(Feature $feature): array
+    {
+        $output = [];
+
+        $subToolNames = $this->getSubToolNames($feature);
+
+        $hasMultiTool = $subToolNames !== null;
+        $hasSingleTool = $this->metadataProvider->getToolDefinitionProviderClassName($feature->getType()) !== null;
+
+        if ($hasMultiTool && $hasSingleTool) {
+            throw new InternalError("Feature cannot have both 'tools' and 'tool'.");
         }
 
-        return $tool;
+        foreach (($subToolNames ?? []) as $toolName) {
+            try {
+                $provider = $this->toolSchemaProviderFactory->create($feature->getType(), $toolName);
+            } catch (UnsupportedType $e) {
+                $message =
+                    "Could not create tool schema provider for feature '{$feature->getId()}', tool '$toolName'.";
+
+                throw new InternalError($message, previous: $e);
+            }
+
+            $output[] = new ProviderEnvelope($provider, $toolName);
+        }
+
+        if ($hasSingleTool) {
+            try {
+                $provider = $this->toolSchemaProviderFactory->create($feature->getType());
+            } catch (UnsupportedType $e) {
+                $message = "Could not create tool schema provider for feature '{$feature->getId()}'.";
+
+                throw new InternalError($message, previous: $e);
+            }
+
+            $output[] = new ProviderEnvelope($provider);
+        }
+
+        if ($output === []) {
+            throw new InternalError("No tools defined for feature type '{$feature->getType()}'.");
+        }
+
+        return $output;
+    }
+
+    /**
+     * @return ?string[]
+     */
+    private function getSubToolNames(Feature $feature): ?array
+    {
+        return $this->metadataProvider->getSubToolNames($feature->getType());
     }
 }
