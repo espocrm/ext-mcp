@@ -45,17 +45,33 @@ class ToolProcessorFactory
     /**
      * @throws InvalidParamsError
      */
-    public function create(string $name): ToolProcessor
+    public function create(string $name, ?string $subName): ToolProcessor
+    {
+        $className = $this->getClassName($name, $subName);
+
+        return $this->injectableFactory->createWithBinding($className, $this->bindingProvider->get());
+    }
+
+    /**
+     * @return class-string<ToolProcessor>
+     * @throws InvalidParamsError
+     */
+    private function getClassName(string $name, ?string $subName): string
     {
         $feature = explode('_', $name)[0];
 
-        /** @var ?class-string<ToolProcessor> $className */
-        $className = $this->metadata->get("app.mcpFeatures.$feature.tool.processorClassName");
+        if ($subName !== null) {
+            /** @var ?class-string<ToolProcessor> $className */
+            $className = $this->metadata->get("app.mcpFeatures.$feature.tools.$subName.processorClassName");
+        } else {
+            /** @var ?class-string<ToolProcessor> $className */
+            $className = $this->metadata->get("app.mcpFeatures.$feature.tool.processorClassName");
+        }
 
         if (!$className) {
             throw new InvalidParamsError("Tool `$name` not found. No processor for `$feature` feature.");
         }
 
-        return $this->injectableFactory->createWithBinding($className, $this->bindingProvider->get());
+        return $className;
     }
 }

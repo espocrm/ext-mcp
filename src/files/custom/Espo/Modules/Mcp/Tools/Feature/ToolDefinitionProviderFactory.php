@@ -30,31 +30,55 @@
 namespace Espo\Modules\Mcp\Tools\Feature;
 
 use Espo\Core\InjectableFactory;
-use Espo\Core\Utils\Metadata;
 use Espo\Modules\Mcp\Tools\Feature\Exceptions\UnsupportedType;
 use Espo\Modules\Mcp\Tools\Mcp\BindingProvider;
+use Espo\Modules\Mcp\Tools\Mcp\Tool\MetadataProvider;
 
 class ToolDefinitionProviderFactory
 {
     public function __construct(
-        private Metadata $metadata,
         private InjectableFactory $injectableFactory,
         private BindingProvider $bindingProvider,
+        private MetadataProvider $metadataProvider,
     ) {}
 
     /**
      * @return ToolDefinitionProvider<Data>
      * @throws UnsupportedType
      */
-    public function create(string $type): ToolDefinitionProvider
+    public function create(string $type, ?string $toolName = null): ToolDefinitionProvider
     {
-        /** @var ?class-string<ToolDefinitionProvider<Data>> $className */
-        $className = $this->metadata->get("app.mcpFeatures.$type.tool.definitionProviderClassName");
+        $className = $this->getClassName($type, $toolName);
+
+        return $this->injectableFactory->createWithBinding($className, $this->bindingProvider->get());
+    }
+
+    /**
+     * @return class-string<ToolDefinitionProvider<Data>>
+     * @throws UnsupportedType
+     */
+    private function getClassName(string $type, ?string $name): string
+    {
+        if ($name !== null) {
+            if (preg_match('/^[a-z][A-Za-z0-9]*$/', $name) !== 1) {
+                throw new UnsupportedType("Tool key must be in camelCase, contain only letters and digits.");
+            }
+
+            $className = $this->metadataProvider->getSubToolDefinitionProviderClassName($type, $name);
+
+            if (!$className) {
+                throw new UnsupportedType("Unsupported tool '$type' '$name'.");
+            }
+
+            return $className;
+        }
+
+        $className = $this->metadataProvider->getToolDefinitionProviderClassName($type);
 
         if (!$className) {
             throw new UnsupportedType("Unsupported type '$type'.");
         }
 
-        return $this->injectableFactory->createWithBinding($className, $this->bindingProvider->get());
+        return $className;
     }
 }

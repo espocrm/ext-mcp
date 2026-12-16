@@ -36,5 +36,6 @@ readonly class ToolEnvelope
     public function __construct(
         public Tool $tool,
         public string $featureId,
+        public ?string $subName,
     ) {}
 }

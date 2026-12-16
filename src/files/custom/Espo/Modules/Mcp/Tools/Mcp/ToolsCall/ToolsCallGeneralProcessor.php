@@ -71,7 +71,7 @@ class ToolsCallGeneralProcessor
 
         $feature = $this->getFeature($toolEnvelope->featureId, $params->name);
 
-        $processor = $this->processorFactory->create($params->name);
+        $processor = $this->processorFactory->create($params->name, $toolEnvelope->subName);
 
         try {
             $data = $this->dataFactory->createForFeature($feature);

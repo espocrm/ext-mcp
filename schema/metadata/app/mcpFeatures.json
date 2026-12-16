@@ -2,8 +2,11 @@
     "$schema": "https://json-schema.org/draft/2020-12/schema",
     "$id": "https://www.espocrm.com/schema/metadata/app/mcpFeatures.json",
     "title": "app/mcpFeatures",
-    "description": "MCP endpoint feature types. Keys are feature types.",
+    "description": "MCP endpoint feature types. Keys are feature types, in PascalCase, letters and digits only.",
     "type": "object",
+    "propertyNames": {
+        "pattern": "^[A-Z][A-Za-z0-9]*$"
+    },
     "additionalProperties": {
         "$ref": "#/$defs/feature",
         "description": "A feature type."
@@ -13,23 +16,19 @@
             "type": "object",
             "properties": {
                 "tool": {
+                    "$ref": "#/$defs/tool"
+                },
+                "tools": {
                     "type": "object",
-                    "description": "The MCP tool the feature provides.",
-                    "properties": {
-                        "definitionProviderClassName": {
-                            "type": "string",
-                            "description": "Provides the tool definition. Should implement `Espo\\Modules\\Mcp\\Tools\\Feature\\ToolDefinitionProvider`."
-                        },
-                        "processorClassName": {
-                            "type": "string",
-                            "description": "Processes tool calls. Should implement `Espo\\Modules\\Mcp\\Tools\\Mcp\\ToolsCall\\ToolProcessor`."
-                        }
+                    "minProperties": 1,
+                    "propertyNames": {
+                        "pattern": "^[a-z][A-Za-z0-9]*$"
                     },
-                    "required": [
-                        "definitionProviderClassName",
-                        "processorClassName"
-                    ],
-                    "additionalProperties": false
+                    "additionalProperties": {
+                        "$ref": "#/$defs/tool",
+                        "description": "A sub tool."
+                    },
+                    "description": "Tools. Defined if the feature provides multiple tools. Keys must be in camelCase, letters and digits only."
                 },
                 "record": {
                     "type": "object",
@@ -93,8 +92,38 @@
                 }
             },
             "required": [
-                "tool",
                 "record"
+            ],
+            "oneOf": [
+                {
+                    "required": [
+                        "tool"
+                    ]
+                },
+                {
+                    "required": [
+                        "tools"
+                    ]
+                }
+            ],
+            "additionalProperties": false
+        },
+        "tool": {
+            "type": "object",
+            "description": "The MCP tool the feature provides.",
+            "properties": {
+                "definitionProviderClassName": {
+                    "type": "string",
+                    "description": "Provides the tool definition. Should implement `Espo\\Modules\\Mcp\\Tools\\Feature\\ToolDefinitionProvider`. The tool name must be the feature type or start with the feature type followed by `_`."
+                },
+                "processorClassName": {
+                    "type": "string",
+                    "description": "Processes tool calls. Should implement `Espo\\Modules\\Mcp\\Tools\\Mcp\\ToolsCall\\ToolProcessor`."
+                }
+            },
+            "required": [
+                "definitionProviderClassName",
+                "processorClassName"
             ],
             "additionalProperties": false
         }
