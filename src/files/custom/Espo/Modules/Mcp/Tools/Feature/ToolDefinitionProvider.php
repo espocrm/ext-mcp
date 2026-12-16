@@ -29,6 +29,7 @@
 
 namespace Espo\Modules\Mcp\Tools\Feature;
 
+use Espo\Modules\Mcp\Tools\Feature\Exceptions\NotEnabled;
 use Espo\Modules\Mcp\Tools\Feature\Exceptions\NoUserAccess;
 use Espo\Modules\Mcp\Tools\Feature\Exceptions\UnsupportedFeatureValue;
 use Espo\Modules\Mcp\Tools\Mcp\Schema\Tool\Tool;
@@ -43,7 +44,9 @@ interface ToolDefinitionProvider
      *
      * @param TData $data
      * @throws UnsupportedFeatureValue
-     * @throws NoUserAccess
+     * @throws NoUserAccess If the user does not have access.
+     * @throws NotEnabled If the tool is not enabled. Useful when multiple tools are defined per feature and
+     *     feature parameters controls which tool is available.
      */
     public function get(Data $data): Tool;
 }

@@ -33,6 +33,7 @@ use Espo\Modules\Mcp\Entities\Endpoint;
 use Espo\Modules\Mcp\Entities\Feature;
 use Espo\Modules\Mcp\Tools\Feature\DataFactory;
 use Espo\Modules\Mcp\Tools\Feature\Exceptions\BadFeatureData;
+use Espo\Modules\Mcp\Tools\Feature\Exceptions\NotEnabled;
 use Espo\Modules\Mcp\Tools\Feature\Exceptions\NoUserAccess;
 use Espo\Modules\Mcp\Tools\Feature\Exceptions\UnsupportedFeatureValue;
 use Espo\Modules\Mcp\Tools\Feature\Exceptions\UnsupportedType;
@@ -140,7 +141,7 @@ class ToolProvider
                 $tool = $item->provider->get($data);
             } catch (UnsupportedFeatureValue $e) {
                 throw new InternalError("Unsupported feature value.", previous: $e);
-            } catch (NoUserAccess) {
+            } catch (NoUserAccess|NotEnabled) {
                 continue;
             }
 
