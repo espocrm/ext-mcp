@@ -84,7 +84,7 @@ class CreatePostToolDefinitionProvider implements ToolDefinitionProvider
             name: CreatePostData::TYPE,
             inputSchema: new RootObjectSchema($this->prepareInputSchema($data)),
             outputSchema: new RootSchema($this->prepareOutputSchema()),
-            title: 'Create stream post',
+            title: 'Create post',
             description: self::DESCRIPTION,
             annotations: new ToolAnnotations(
                 readOnlyHint: false,
