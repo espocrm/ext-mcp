@@ -110,6 +110,7 @@ class RecordStreamToolDefinitionProvider implements ToolDefinitionProvider
             name: RecordStreamData::TYPE,
             inputSchema: new RootObjectSchema($this->prepareInputSchema($data)),
             outputSchema: new RootSchema($this->prepareOutputSchema()),
+            title: 'Read record stream',
             description: self::DESCRIPTION,
             annotations: new ToolAnnotations(
                 readOnlyHint: true,

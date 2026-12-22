@@ -118,6 +118,7 @@ class FindToolDefinitionProvider implements ToolDefinitionProvider
             name: 'Find_' . $data->entityType,
             inputSchema: new RootObjectSchema($this->prepareInputSchema($data)),
             outputSchema: new RootSchema($this->prepareOutputSchema($data)),
+            title: 'Find ' . $this->defaultLanguage->translateLabel($data->entityType, 'scopeNamesPlural'),
             description: $this->getDescription($data),
             annotations: new ToolAnnotations(
                 readOnlyHint: true,

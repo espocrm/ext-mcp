@@ -81,6 +81,7 @@ class ReadToolDefinitionProvider implements ToolDefinitionProvider
             name: 'Read_' . $data->entityType,
             inputSchema: new RootObjectSchema($this->prepareInputSchema($data)),
             outputSchema: new RootSchema($this->prepareOutputSchema($data)),
+            title: 'Read ' . $this->defaultLanguage->translateLabel($data->entityType, 'scopeNames'),
             description: $this->getDescription($data),
             annotations: new ToolAnnotations(
                 readOnlyHint: true,

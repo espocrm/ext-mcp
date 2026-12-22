@@ -81,6 +81,7 @@ class CreateToolDefinitionProvider implements ToolDefinitionProvider
             name: 'Create_' . $data->entityType,
             inputSchema: new RootObjectSchema($this->prepareInputSchema($data)),
             outputSchema: new RootSchema($this->prepareOutputSchema($data)),
+            title: 'Create ' . $this->defaultLanguage->translateLabel($data->entityType, 'scopeNames'),
             description: $this->getDescription($data),
             annotations: new ToolAnnotations(
                 readOnlyHint: false,

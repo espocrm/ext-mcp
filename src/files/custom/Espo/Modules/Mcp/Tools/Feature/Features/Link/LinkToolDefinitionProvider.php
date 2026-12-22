@@ -94,6 +94,7 @@ class LinkToolDefinitionProvider implements ToolDefinitionProvider
             name: 'Link_' . $data->entityType,
             inputSchema: new RootObjectSchema($this->prepareInputSchema($data, $links)),
             outputSchema: new RootSchema($this->prepareOutputSchema()),
+            title: 'Link ' . $this->defaultLanguage->translateLabel($data->entityType, 'scopeNames'),
             description: $this->getDescription($data),
             annotations: new ToolAnnotations(
                 readOnlyHint: false,

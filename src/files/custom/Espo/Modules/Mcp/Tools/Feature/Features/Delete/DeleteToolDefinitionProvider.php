@@ -72,6 +72,7 @@ class DeleteToolDefinitionProvider implements ToolDefinitionProvider
             name: 'Delete_' . $data->entityType,
             inputSchema: new RootObjectSchema($this->prepareInputSchema()),
             outputSchema: new RootSchema($this->prepareOutputSchema($data)),
+            title: 'Delete ' . $this->defaultLanguage->translateLabel($data->entityType, 'scopeNames'),
             description: $this->getDescription($data),
             annotations: new ToolAnnotations(
                 readOnlyHint: false,

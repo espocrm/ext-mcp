@@ -77,6 +77,7 @@ class UpdateToolDefinitionProvider implements ToolDefinitionProvider
             name: 'Update_' . $data->entityType,
             inputSchema: new RootObjectSchema($this->prepareInputSchema($data)),
             outputSchema: new RootSchema($this->prepareOutputSchema($data)),
+            title: 'Update ' . $this->defaultLanguage->translateLabel($data->entityType, 'scopeNames'),
             description: $this->getDescription($data),
             annotations: new ToolAnnotations(
                 readOnlyHint: false,
