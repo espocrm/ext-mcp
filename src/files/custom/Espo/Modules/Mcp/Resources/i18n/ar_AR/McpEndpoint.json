@@ -1,0 +1,26 @@
+{
+    "labels": {
+        "Create McpEndpoint": "إنشاء نقطة نهاية MCP"
+    },
+    "fields": {
+        "status": "الحالة",
+        "slug": "المعرّف في الرابط",
+        "url": "رابط نقطة النهاية",
+        "publicDescription": "الوصف العام"
+    },
+    "links": {
+        "features": "الميزات",
+        "users": "المستخدمون"
+    },
+    "options": {
+        "status": {
+            "Active": "نشط",
+            "Inactive": "غير نشط"
+        }
+    },
+    "tooltips": {
+        "publicDescription": "الوصف المتاح لعملاء MCP.",
+        "actions": "الإجراءات المتاحة لنقطة النهاية هذه.",
+        "slug": "يحدد مسار URL لنقطة النهاية. يجب أن يبدأ بحرف لاتيني صغير وأن يحتوي على أحرف لاتينية وأرقام فقط. أمثلة: `sales`، `support`."
+    }
+}

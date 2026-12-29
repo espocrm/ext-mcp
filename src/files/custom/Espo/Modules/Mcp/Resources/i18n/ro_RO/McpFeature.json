@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "Creează funcționalitate"
+    },
+    "fields": {
+        "status": "Stare",
+        "endpoint": "Endpoint",
+        "type": "Tip",
+        "data": "Date",
+        "text": "Țintă"
+    },
+    "links": {
+        "endpoint": "Endpoint"
+    },
+    "options": {
+        "status": {
+            "Active": "Activ",
+            "Inactive": "Inactiv"
+        },
+        "type": {
+            "Find": "Căutare",
+            "Read": "Citire",
+            "Create": "Creare",
+            "Update": "Actualizare",
+            "Delete": "Ștergere",
+            "Link": "Asociere",
+            "RecordStream": "Fluxul înregistrării",
+            "CreatePost": "Creare postare"
+        }
+    },
+    "dataFields": {
+        "entityType": "Tip de entitate",
+        "selectFields": "Câmpuri de preluat",
+        "primaryFilters": "Filtre principale",
+        "boolFilters": "Filtre booleene",
+        "filterFields": "Câmpuri de filtrare",
+        "textFilter": "Filtru de text",
+        "writeFields": "Câmpuri de scriere",
+        "entityTypes": "Tipuri de entități",
+        "links": "Legături"
+    },
+    "messages": {
+        "featureAlreadyExists": "Aceeași funcționalitate există deja în endpoint."
+    },
+    "strings": {
+        "alwaysIncluded": "Inclus întotdeauna"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "Specificați tipurile de entități în fluxul cărora clientul poate crea postări.",
+        "recordStreamEntityTypes": "Specificați tipurile de entități al căror flux poate fi vizualizat de client.",
+        "updateWriteFields": "Specificați în ce câmpuri are voie să scrie clientul.",
+        "createWriteFields": "Specificați în ce câmpuri are voie să scrie clientul.\n\nAsigurați-vă că sunt incluse toate câmpurile obligatorii (marcate cu `*`), cu excepția cazului în care au valori implicite sau sunt calculate programatic.",
+        "findSelectFields": "Specificați ce câmpuri pot fi preluate și, opțional, o descriere (pentru LLM) pentru fiecare câmp.",
+        "linkLinks": "Specificați prin ce legături are voie clientul să asocieze și să dezasocieze înregistrări și, opțional, o descriere (pentru LLM) pentru fiecare legătură."
+    }
+}

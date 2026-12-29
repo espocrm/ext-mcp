@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "Napravi funkciju"
+    },
+    "fields": {
+        "status": "Status",
+        "endpoint": "Krajnja tačka",
+        "type": "Tip",
+        "data": "Podaci",
+        "text": "Meta"
+    },
+    "links": {
+        "endpoint": "Krajnja tačka"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktivan",
+            "Inactive": "Neaktivan"
+        },
+        "type": {
+            "Find": "Pretraga",
+            "Read": "Čitanje",
+            "Create": "Pravljenje",
+            "Update": "Ažuriranje",
+            "Delete": "Brisanje",
+            "Link": "Povezivanje",
+            "RecordStream": "Tok vesti zapisa",
+            "CreatePost": "Pravljenje objave"
+        }
+    },
+    "dataFields": {
+        "entityType": "Tip entiteta",
+        "selectFields": "Polja za preuzimanje",
+        "primaryFilters": "Primarni filteri",
+        "boolFilters": "Logički filteri",
+        "filterFields": "Polja za filtriranje",
+        "textFilter": "Tekstualni filter",
+        "writeFields": "Polja za upis",
+        "entityTypes": "Tipovi entiteta",
+        "links": "Veze"
+    },
+    "messages": {
+        "featureAlreadyExists": "Ista funkcija već postoji u krajnjoj tački."
+    },
+    "strings": {
+        "alwaysIncluded": "Uvek uključeno"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "Navedite tipove entiteta u čijem toku vesti klijent može da pravi objave.",
+        "recordStreamEntityTypes": "Navedite tipove entiteta čiji tok vesti klijent može da pregleda.",
+        "updateWriteFields": "Navedite u koja polja klijent sme da upisuje.",
+        "createWriteFields": "Navedite u koja polja klijent sme da upisuje.\n\nProverite da li su uključena sva obavezna polja (označena sa `*`), osim ako imaju podrazumevane vrednosti ili se izračunavaju programski.",
+        "findSelectFields": "Navedite koja polja je dozvoljeno preuzimati i opcioni opis (za LLM) za svako polje.",
+        "linkLinks": "Navedite preko kojih veza klijent sme da povezuje zapise i uklanja njihove veze i opcioni opis (za LLM) za svaku vezu."
+    }
+}

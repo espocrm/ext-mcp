@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "Vytvořit funkci"
+    },
+    "fields": {
+        "status": "Stav",
+        "endpoint": "Koncový bod",
+        "type": "Typ",
+        "data": "Data",
+        "text": "Cíl"
+    },
+    "links": {
+        "endpoint": "Koncový bod"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktivní",
+            "Inactive": "Neaktivní"
+        },
+        "type": {
+            "Find": "Vyhledat",
+            "Read": "Číst",
+            "Create": "Vytvořit",
+            "Update": "Aktualizovat",
+            "Delete": "Smazat",
+            "Link": "Propojit",
+            "RecordStream": "Stream záznamu",
+            "CreatePost": "Vytvořit příspěvek"
+        }
+    },
+    "dataFields": {
+        "entityType": "Typ entity",
+        "selectFields": "Načítaná pole",
+        "primaryFilters": "Primární filtry",
+        "boolFilters": "Booleovské filtry",
+        "filterFields": "Pole pro filtrování",
+        "textFilter": "Textový filtr",
+        "writeFields": "Zapisovaná pole",
+        "entityTypes": "Typy entit",
+        "links": "Odkazy"
+    },
+    "messages": {
+        "featureAlreadyExists": "Stejná funkce již v koncovém bodu existuje."
+    },
+    "strings": {
+        "alwaysIncluded": "Vždy zahrnuto"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "Určete typy entit, u kterých může klient vytvářet příspěvky ve streamu.",
+        "recordStreamEntityTypes": "Určete typy entit, jejichž záznamy ve streamu může klient zobrazit.",
+        "updateWriteFields": "Určete, do kterých polí smí klient zapisovat.",
+        "createWriteFields": "Určete, do kterých polí smí klient zapisovat.\n\nUjistěte se, že jsou zahrnuta všechna povinná pole (označená `*`), pokud nemají výchozí hodnoty nebo se nevypočítávají programově.",
+        "findSelectFields": "Určete, která pole je povoleno načítat, a volitelně popis (pro LLM) ke každému poli.",
+        "linkLinks": "Určete, přes které odkazy smí klient propojovat záznamy a rušit jejich propojení, a volitelně popis (pro LLM) ke každému odkazu."
+    }
+}

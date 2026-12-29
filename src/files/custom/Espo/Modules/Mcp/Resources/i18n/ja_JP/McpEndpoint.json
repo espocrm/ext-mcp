@@ -1,0 +1,26 @@
+{
+    "labels": {
+        "Create McpEndpoint": "MCP エンドポイントを作成"
+    },
+    "fields": {
+        "status": "状態",
+        "slug": "スラッグ",
+        "url": "エンドポイント URL",
+        "publicDescription": "公開用の説明"
+    },
+    "links": {
+        "features": "機能",
+        "users": "ユーザー"
+    },
+    "options": {
+        "status": {
+            "Active": "アクティブ",
+            "Inactive": "非アクティブ"
+        }
+    },
+    "tooltips": {
+        "publicDescription": "MCP クライアントに公開される説明。",
+        "actions": "このエンドポイントで利用可能なアクション。",
+        "slug": "エンドポイントの URL パスを定義します。英小文字で始まり、英字と数字のみを含む必要があります。例: `sales`、`support`。"
+    }
+}

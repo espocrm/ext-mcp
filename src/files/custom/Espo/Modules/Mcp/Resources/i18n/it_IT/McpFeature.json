@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "Crea Funzionalità"
+    },
+    "fields": {
+        "status": "Stato",
+        "endpoint": "Endpoint",
+        "type": "Tipo",
+        "data": "Dati",
+        "text": "Destinazione"
+    },
+    "links": {
+        "endpoint": "Endpoint"
+    },
+    "options": {
+        "status": {
+            "Active": "Attivo",
+            "Inactive": "Inattivo"
+        },
+        "type": {
+            "Find": "Ricerca",
+            "Read": "Visualizzazione",
+            "Create": "Creazione",
+            "Update": "Aggiornamento",
+            "Delete": "Eliminazione",
+            "Link": "Collegamento",
+            "RecordStream": "Flusso Attività del Record",
+            "CreatePost": "Creazione Post"
+        }
+    },
+    "dataFields": {
+        "entityType": "Tipo di Entità",
+        "selectFields": "Campi da Recuperare",
+        "primaryFilters": "Filtri Primari",
+        "boolFilters": "Filtri Booleani",
+        "filterFields": "Campi Filtro",
+        "textFilter": "Filtro Testuale",
+        "writeFields": "Campi Scrivibili",
+        "entityTypes": "Tipi di Entità",
+        "links": "Collegamenti"
+    },
+    "messages": {
+        "featureAlreadyExists": "La stessa funzionalità esiste già nell'endpoint."
+    },
+    "strings": {
+        "alwaysIncluded": "Sempre incluso"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "Specificare i tipi di entità nel cui flusso attività il client può creare post.",
+        "recordStreamEntityTypes": "Specificare i tipi di entità di cui il client può visualizzare il flusso attività.",
+        "updateWriteFields": "Specificare quali campi il client è autorizzato a scrivere.",
+        "createWriteFields": "Specificare quali campi il client è autorizzato a scrivere.\n\nAssicurarsi che tutti i campi obbligatori (contrassegnati con `*`) siano inclusi, a meno che non abbiano valori predefiniti o siano calcolati a livello di codice.",
+        "findSelectFields": "Specificare quali campi è consentito recuperare e una descrizione facoltativa (per l'LLM) per ciascun campo.",
+        "linkLinks": "Specificare tramite quali collegamenti il client è autorizzato a collegare e scollegare i record e una descrizione facoltativa (per l'LLM) per ciascun collegamento."
+    }
+}

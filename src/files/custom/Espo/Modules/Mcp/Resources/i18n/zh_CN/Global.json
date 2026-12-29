@@ -1,0 +1,12 @@
+{
+    "scopeNames": {
+        "McpEndpoint": "MCP 端点",
+        "McpFeature": "MCP 功能",
+        "Mcp": "MCP"
+    },
+    "scopeNamesPlural": {
+        "McpEndpoint": "MCP 端点",
+        "McpFeature": "MCP 功能",
+        "Mcp": "MCP"
+    }
+}

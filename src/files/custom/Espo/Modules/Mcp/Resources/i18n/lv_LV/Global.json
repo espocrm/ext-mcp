@@ -1,0 +1,12 @@
+{
+    "scopeNames": {
+        "McpEndpoint": "MCP galapunkts",
+        "McpFeature": "MCP funkcija",
+        "Mcp": "MCP"
+    },
+    "scopeNamesPlural": {
+        "McpEndpoint": "MCP galapunkti",
+        "McpFeature": "MCP funkcijas",
+        "Mcp": "MCP"
+    }
+}

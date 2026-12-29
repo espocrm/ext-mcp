@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "Opret funktion"
+    },
+    "fields": {
+        "status": "Status",
+        "endpoint": "Endpoint",
+        "type": "Type",
+        "data": "Data",
+        "text": "Mål"
+    },
+    "links": {
+        "endpoint": "Endpoint"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiv",
+            "Inactive": "Inaktiv"
+        },
+        "type": {
+            "Find": "Find",
+            "Read": "Læs",
+            "Create": "Opret",
+            "Update": "Opdater",
+            "Delete": "Slet",
+            "Link": "Tilknyt",
+            "RecordStream": "Postens aktivitetsstrøm",
+            "CreatePost": "Opret opslag"
+        }
+    },
+    "dataFields": {
+        "entityType": "Entitetstype",
+        "selectFields": "Felter til hentning",
+        "primaryFilters": "Primære filtre",
+        "boolFilters": "Boolske filtre",
+        "filterFields": "Filterfelter",
+        "textFilter": "Tekstfilter",
+        "writeFields": "Skrivbare felter",
+        "entityTypes": "Entitetstyper",
+        "links": "Links"
+    },
+    "messages": {
+        "featureAlreadyExists": "Den samme funktion findes allerede i dette endpoint."
+    },
+    "strings": {
+        "alwaysIncluded": "Altid inkluderet"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "Angiv de entitetstyper, hvor klienten kan oprette opslag i aktivitetsstrømmen.",
+        "recordStreamEntityTypes": "Angiv de entitetstyper, hvis aktivitetsstrøm klienten kan se.",
+        "updateWriteFields": "Angiv, hvilke felter klienten har tilladelse til at skrive.",
+        "createWriteFields": "Angiv, hvilke felter klienten har tilladelse til at skrive.\n\nSørg for, at alle påkrævede felter (markeret med `*`) er inkluderet, medmindre de har standardværdier eller beregnes programmatisk.",
+        "findSelectFields": "Angiv, hvilke felter det er tilladt at hente, og en valgfri beskrivelse (til LLM) for hvert felt.",
+        "linkLinks": "Angiv, hvilke links klienten har tilladelse til at bruge til at tilknytte poster og fjerne tilknytninger, og en valgfri beskrivelse (til LLM) for hvert link."
+    }
+}

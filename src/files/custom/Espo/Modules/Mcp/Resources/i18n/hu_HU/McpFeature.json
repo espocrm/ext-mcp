@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "Funkció létrehozása"
+    },
+    "fields": {
+        "status": "Állapot",
+        "endpoint": "Végpont",
+        "type": "Típus",
+        "data": "Adatok",
+        "text": "Cél"
+    },
+    "links": {
+        "endpoint": "Végpont"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktív",
+            "Inactive": "Inaktív"
+        },
+        "type": {
+            "Find": "Keresés",
+            "Read": "Olvasás",
+            "Create": "Létrehozás",
+            "Update": "Frissítés",
+            "Delete": "Törlés",
+            "Link": "Összekapcsolás",
+            "RecordStream": "Rekord hírfolyama",
+            "CreatePost": "Bejegyzés létrehozása"
+        }
+    },
+    "dataFields": {
+        "entityType": "Entitástípus",
+        "selectFields": "Lekérhető mezők",
+        "primaryFilters": "Elsődleges szűrők",
+        "boolFilters": "Logikai szűrők",
+        "filterFields": "Szűrőmezők",
+        "textFilter": "Szöveges szűrő",
+        "writeFields": "Írható mezők",
+        "entityTypes": "Entitástípusok",
+        "links": "Linkek"
+    },
+    "messages": {
+        "featureAlreadyExists": "Ugyanez a funkció már létezik a végpontban."
+    },
+    "strings": {
+        "alwaysIncluded": "Mindig szerepel"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "Adja meg azokat az entitástípusokat, amelyek hírfolyamában a kliens bejegyzéseket hozhat létre.",
+        "recordStreamEntityTypes": "Adja meg azokat az entitástípusokat, amelyek hírfolyamát a kliens megtekintheti.",
+        "updateWriteFields": "Adja meg, hogy a kliens mely mezőket írhatja.",
+        "createWriteFields": "Adja meg, hogy a kliens mely mezőket írhatja.\n\nGyőződjön meg arról, hogy minden kötelező mező (`*` jellel jelölve) szerepel, kivéve, ha alapértelmezett értékkel rendelkezik, vagy programozottan kerül kiszámításra.",
+        "findSelectFields": "Adja meg, hogy mely mezők kérhetők le, és opcionálisan egy leírást (az LLM számára) minden mezőhöz.",
+        "linkLinks": "Adja meg, hogy a kliens mely linkeken keresztül kapcsolhat össze és választhat le rekordokat, és opcionálisan egy leírást (az LLM számára) minden linkhez."
+    }
+}

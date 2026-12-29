@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "Creëer functie"
+    },
+    "fields": {
+        "status": "Status",
+        "endpoint": "Eindpunt",
+        "type": "Type",
+        "data": "Data",
+        "text": "Doel"
+    },
+    "links": {
+        "endpoint": "Eindpunt"
+    },
+    "options": {
+        "status": {
+            "Active": "Actief",
+            "Inactive": "Inactief"
+        },
+        "type": {
+            "Find": "Zoek",
+            "Read": "Lees",
+            "Create": "Creëer",
+            "Update": "Update",
+            "Delete": "Verwijder",
+            "Link": "Koppel",
+            "RecordStream": "Stream van record",
+            "CreatePost": "Creëer bericht"
+        }
+    },
+    "dataFields": {
+        "entityType": "Type entiteit",
+        "selectFields": "Op te halen velden",
+        "primaryFilters": "Primaire filters",
+        "boolFilters": "Booleaanse filters",
+        "filterFields": "Filtervelden",
+        "textFilter": "Tekstfilter",
+        "writeFields": "Schrijfbare velden",
+        "entityTypes": "Entiteittypes",
+        "links": "Links"
+    },
+    "messages": {
+        "featureAlreadyExists": "Dezelfde functie bestaat al in het eindpunt."
+    },
+    "strings": {
+        "alwaysIncluded": "Altijd inbegrepen"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "Geef de entiteittypes op waarbij de client streamberichten kan creëren.",
+        "recordStreamEntityTypes": "Geef de entiteittypes op waarvan de client de streamitems kan bekijken.",
+        "updateWriteFields": "Geef op welke velden de client mag schrijven.",
+        "createWriteFields": "Geef op welke velden de client mag schrijven.\n\nZorg ervoor dat alle verplichte velden (gemarkeerd met `*`) zijn opgenomen, tenzij ze standaardwaarden hebben of programmatisch worden berekend.",
+        "findSelectFields": "Geef op welke velden mogen worden opgehaald en eventueel een beschrijving (voor het LLM) per veld.",
+        "linkLinks": "Geef op via welke links de client records mag koppelen en ontkoppelen en eventueel een beschrijving (voor het LLM) per link."
+    }
+}

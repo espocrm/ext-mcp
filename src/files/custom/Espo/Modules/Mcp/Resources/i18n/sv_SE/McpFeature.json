@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "Skapa funktion"
+    },
+    "fields": {
+        "status": "Status",
+        "endpoint": "Slutpunkt",
+        "type": "Typ",
+        "data": "Data",
+        "text": "Mål"
+    },
+    "links": {
+        "endpoint": "Slutpunkt"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiv",
+            "Inactive": "Inaktiv"
+        },
+        "type": {
+            "Find": "Sök",
+            "Read": "Läs",
+            "Create": "Skapa",
+            "Update": "Uppdatera",
+            "Delete": "Ta bort",
+            "Link": "Länka",
+            "RecordStream": "Postens flöde",
+            "CreatePost": "Skapa inlägg"
+        }
+    },
+    "dataFields": {
+        "entityType": "Enhetstyp",
+        "selectFields": "Fält att hämta",
+        "primaryFilters": "Primära filter",
+        "boolFilters": "Booleska filter",
+        "filterFields": "Filterfält",
+        "textFilter": "Textfilter",
+        "writeFields": "Skrivbara fält",
+        "entityTypes": "Enhetstyper",
+        "links": "Länkar"
+    },
+    "messages": {
+        "featureAlreadyExists": "Samma funktion finns redan i slutpunkten."
+    },
+    "strings": {
+        "alwaysIncluded": "Ingår alltid"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "Ange de enhetstyper där klienten kan skapa inlägg i flödet.",
+        "recordStreamEntityTypes": "Ange de enhetstyper vars flödesposter klienten kan visa.",
+        "updateWriteFields": "Ange vilka fält klienten får skriva till.",
+        "createWriteFields": "Ange vilka fält klienten får skriva till.\n\nSe till att alla obligatoriska fält (markerade med `*`) ingår, såvida de inte har standardvärden eller beräknas programmatiskt.",
+        "findSelectFields": "Ange vilka fält som får hämtas och en valfri beskrivning (för LLM) för varje fält.",
+        "linkLinks": "Ange via vilka länkar klienten får länka poster och ta bort länkar mellan poster och en valfri beskrivning (för LLM) för varje länk."
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "scopeNames": {
+        "McpEndpoint": "Điểm cuối MCP",
+        "McpFeature": "Tính năng MCP",
+        "Mcp": "MCP"
+    },
+    "scopeNamesPlural": {
+        "McpEndpoint": "Điểm cuối MCP",
+        "McpFeature": "Tính năng MCP",
+        "Mcp": "MCP"
+    }
+}

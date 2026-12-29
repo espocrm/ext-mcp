@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "Criar Funcionalidade"
+    },
+    "fields": {
+        "status": "Status",
+        "endpoint": "Endpoint",
+        "type": "Tipo",
+        "data": "Dados",
+        "text": "Alvo"
+    },
+    "links": {
+        "endpoint": "Endpoint"
+    },
+    "options": {
+        "status": {
+            "Active": "Ativa",
+            "Inactive": "Inativa"
+        },
+        "type": {
+            "Find": "Buscar",
+            "Read": "Ler",
+            "Create": "Criar",
+            "Update": "Atualizar",
+            "Delete": "Excluir",
+            "Link": "Vincular",
+            "RecordStream": "Fluxo do Registro",
+            "CreatePost": "Criar Post"
+        }
+    },
+    "dataFields": {
+        "entityType": "Tipo de Entidade",
+        "selectFields": "Campos de Leitura",
+        "primaryFilters": "Filtros Primários",
+        "boolFilters": "Filtros Booleanos",
+        "filterFields": "Campos de Filtro",
+        "textFilter": "Filtro de Texto",
+        "writeFields": "Campos de Escrita",
+        "entityTypes": "Tipos de Entidade",
+        "links": "Links"
+    },
+    "messages": {
+        "featureAlreadyExists": "A mesma funcionalidade já existe no endpoint."
+    },
+    "strings": {
+        "alwaysIncluded": "Sempre incluído"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "Especifique os tipos de entidade em cujo fluxo o cliente pode criar posts.",
+        "recordStreamEntityTypes": "Especifique os tipos de entidade cujo fluxo o cliente pode visualizar.",
+        "updateWriteFields": "Especifique em quais campos o cliente pode escrever.",
+        "createWriteFields": "Especifique em quais campos o cliente pode escrever.\n\nCertifique-se de que todos os campos obrigatórios (marcados com `*`) estejam incluídos, a menos que tenham valores padrão ou sejam calculados programaticamente.",
+        "findSelectFields": "Especifique quais campos podem ser obtidos e uma descrição opcional (para o LLM) para cada campo.",
+        "linkLinks": "Especifique por meio de quais links o cliente pode vincular e desvincular registros e uma descrição opcional (para o LLM) para cada link."
+    }
+}

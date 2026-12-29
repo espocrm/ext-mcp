@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "Vytvoriť funkciu"
+    },
+    "fields": {
+        "status": "Stav",
+        "endpoint": "Koncový bod",
+        "type": "Typ",
+        "data": "Dáta",
+        "text": "Cieľ"
+    },
+    "links": {
+        "endpoint": "Koncový bod"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktívne",
+            "Inactive": "Neaktívne"
+        },
+        "type": {
+            "Find": "Vyhľadať",
+            "Read": "Čítať",
+            "Create": "Vytvoriť",
+            "Update": "Aktualizovať",
+            "Delete": "Vymazať",
+            "Link": "Prepojiť",
+            "RecordStream": "Stream záznamu",
+            "CreatePost": "Vytvoriť príspevok"
+        }
+    },
+    "dataFields": {
+        "entityType": "Typ entity",
+        "selectFields": "Načítavané polia",
+        "primaryFilters": "Primárne filtre",
+        "boolFilters": "Booleovské filtre",
+        "filterFields": "Polia na filtrovanie",
+        "textFilter": "Textový filter",
+        "writeFields": "Zapisované polia",
+        "entityTypes": "Typy entít",
+        "links": "Odkazy"
+    },
+    "messages": {
+        "featureAlreadyExists": "Rovnaká funkcia už v koncovom bode existuje."
+    },
+    "strings": {
+        "alwaysIncluded": "Vždy zahrnuté"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "Určte typy entít, pri ktorých môže klient vytvárať príspevky v streame.",
+        "recordStreamEntityTypes": "Určte typy entít, ktorých záznamy v streame môže klient zobraziť.",
+        "updateWriteFields": "Určte, do ktorých polí smie klient zapisovať.",
+        "createWriteFields": "Určte, do ktorých polí smie klient zapisovať.\n\nUistite sa, že sú zahrnuté všetky povinné polia (označené `*`), pokiaľ nemajú predvolené hodnoty alebo sa nevypočítavajú programovo.",
+        "findSelectFields": "Určte, ktoré polia je povolené načítavať, a voliteľne popis (pre LLM) ku každému poľu.",
+        "linkLinks": "Určte, cez ktoré odkazy smie klient prepájať záznamy a rušiť ich prepojenie, a voliteľne popis (pre LLM) ku každému odkazu."
+    }
+}

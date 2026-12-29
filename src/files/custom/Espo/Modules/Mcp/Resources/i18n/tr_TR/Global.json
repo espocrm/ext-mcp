@@ -1,0 +1,12 @@
+{
+    "scopeNames": {
+        "McpEndpoint": "MCP Uç Noktası",
+        "McpFeature": "MCP Özelliği",
+        "Mcp": "MCP"
+    },
+    "scopeNamesPlural": {
+        "McpEndpoint": "MCP Uç Noktaları",
+        "McpFeature": "MCP Özellikleri",
+        "Mcp": "MCP"
+    }
+}

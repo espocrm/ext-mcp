@@ -1,0 +1,12 @@
+{
+    "scopeNames": {
+        "McpEndpoint": "Endpoint MCP",
+        "McpFeature": "Λειτουργία MCP",
+        "Mcp": "MCP"
+    },
+    "scopeNamesPlural": {
+        "McpEndpoint": "Endpoints MCP",
+        "McpFeature": "Λειτουργίες MCP",
+        "Mcp": "MCP"
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "新增功能"
+    },
+    "fields": {
+        "status": "狀態",
+        "endpoint": "端點",
+        "type": "類型",
+        "data": "資料",
+        "text": "目標"
+    },
+    "links": {
+        "endpoint": "端點"
+    },
+    "options": {
+        "status": {
+            "Active": "啟用",
+            "Inactive": "停用"
+        },
+        "type": {
+            "Find": "尋找",
+            "Read": "讀取",
+            "Create": "新增",
+            "Update": "更新",
+            "Delete": "刪除",
+            "Link": "連結",
+            "RecordStream": "記錄動態",
+            "CreatePost": "新增發文"
+        }
+    },
+    "dataFields": {
+        "entityType": "實體類型",
+        "selectFields": "讀取欄位",
+        "primaryFilters": "主要過濾器",
+        "boolFilters": "布林值過濾器",
+        "filterFields": "過濾欄位",
+        "textFilter": "文字過濾器",
+        "writeFields": "寫入欄位",
+        "entityTypes": "實體類型",
+        "links": "連結"
+    },
+    "messages": {
+        "featureAlreadyExists": "該端點中已存在相同的功能。"
+    },
+    "strings": {
+        "alwaysIncluded": "一律包含"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "指定用戶端可以在其動態中新增發文的實體類型。",
+        "recordStreamEntityTypes": "指定用戶端可以檢視其動態項目的實體類型。",
+        "updateWriteFields": "指定允許用戶端寫入的欄位。",
+        "createWriteFields": "指定允許用戶端寫入的欄位。\n\n請確保包含所有必填欄位（標有 `*`），除非這些欄位有預設值或由程式計算得出。",
+        "findSelectFields": "指定允許擷取的欄位，並可為每個欄位提供選填的描述（供 LLM 使用）。",
+        "linkLinks": "指定允許用戶端透過哪些連結來建立和取消記錄之間的關聯，並可為每個連結提供選填的描述（供 LLM 使用）。"
+    }
+}

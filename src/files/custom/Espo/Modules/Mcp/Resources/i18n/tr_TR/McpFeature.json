@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "Özellik Oluştur"
+    },
+    "fields": {
+        "status": "Durum",
+        "endpoint": "Uç Nokta",
+        "type": "Tip",
+        "data": "Veri",
+        "text": "Hedef"
+    },
+    "links": {
+        "endpoint": "Uç Nokta"
+    },
+    "options": {
+        "status": {
+            "Active": "Etkin",
+            "Inactive": "Pasif"
+        },
+        "type": {
+            "Find": "Bul",
+            "Read": "Oku",
+            "Create": "Oluştur",
+            "Update": "Güncelle",
+            "Delete": "Sil",
+            "Link": "İlişkilendir",
+            "RecordStream": "Kayıt Akışı",
+            "CreatePost": "Gönderi Oluştur"
+        }
+    },
+    "dataFields": {
+        "entityType": "Varlık Türü",
+        "selectFields": "Getirilecek Alanlar",
+        "primaryFilters": "Birincil Filtreler",
+        "boolFilters": "Mantıksal Filtreler",
+        "filterFields": "Filtre Alanları",
+        "textFilter": "Metin Filtresi",
+        "writeFields": "Yazılabilir Alanlar",
+        "entityTypes": "Varlık Türleri",
+        "links": "Bağlantılar"
+    },
+    "messages": {
+        "featureAlreadyExists": "Aynı özellik uç noktada zaten mevcut."
+    },
+    "strings": {
+        "alwaysIncluded": "Her zaman dahil"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "İstemcinin akışında gönderi oluşturabileceği varlık türlerini belirtin.",
+        "recordStreamEntityTypes": "İstemcinin akış girdilerini görüntüleyebileceği varlık türlerini belirtin.",
+        "updateWriteFields": "İstemcinin hangi alanlara yazmasına izin verildiğini belirtin.",
+        "createWriteFields": "İstemcinin hangi alanlara yazmasına izin verildiğini belirtin.\n\nVarsayılan değerleri olmadığı veya programatik olarak hesaplanmadığı sürece tüm zorunlu alanların (`*` ile işaretli) dahil edildiğinden emin olun.",
+        "findSelectFields": "Hangi alanların getirilmesine izin verileceğini ve her alan için isteğe bağlı bir açıklama (LLM için) belirtin.",
+        "linkLinks": "İstemcinin hangi bağlantılar üzerinden kayıtları ilişkilendirmesine ve ilişkilerini kaldırmasına izin verildiğini ve her bağlantı için isteğe bağlı bir açıklama (LLM için) belirtin."
+    }
+}

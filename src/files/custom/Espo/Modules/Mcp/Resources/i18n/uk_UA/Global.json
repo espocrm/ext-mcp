@@ -1,0 +1,12 @@
+{
+    "scopeNames": {
+        "McpEndpoint": "Кінцева точка MCP",
+        "McpFeature": "Функція MCP",
+        "Mcp": "MCP"
+    },
+    "scopeNamesPlural": {
+        "McpEndpoint": "Кінцеві точки MCP",
+        "McpFeature": "Функції MCP",
+        "Mcp": "MCP"
+    }
+}

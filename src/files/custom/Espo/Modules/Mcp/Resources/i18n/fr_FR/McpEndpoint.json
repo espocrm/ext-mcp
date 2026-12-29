@@ -1,0 +1,26 @@
+{
+    "labels": {
+        "Create McpEndpoint": "Créer un point final MCP"
+    },
+    "fields": {
+        "status": "Statut",
+        "slug": "Slug",
+        "url": "URL du point final",
+        "publicDescription": "Description publique"
+    },
+    "links": {
+        "features": "Fonctionnalités",
+        "users": "Utilisateurs"
+    },
+    "options": {
+        "status": {
+            "Active": "Actif",
+            "Inactive": "Inactif"
+        }
+    },
+    "tooltips": {
+        "publicDescription": "Description exposée aux clients MCP.",
+        "actions": "Actions disponibles pour ce point final.",
+        "slug": "Définit le chemin d'URL du point final. Doit commencer par une lettre minuscule et ne contenir que des lettres (sans accents) et des chiffres. Exemples : `sales`, `support`."
+    }
+}

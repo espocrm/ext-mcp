@@ -1,0 +1,12 @@
+{
+    "scopeNames": {
+        "McpEndpoint": "MCP اینڈ پوائنٹ",
+        "McpFeature": "MCP فیچر",
+        "Mcp": "MCP"
+    },
+    "scopeNamesPlural": {
+        "McpEndpoint": "MCP اینڈ پوائنٹس",
+        "McpFeature": "MCP فیچرز",
+        "Mcp": "MCP"
+    }
+}

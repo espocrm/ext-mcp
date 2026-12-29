@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "기능 등록"
+    },
+    "fields": {
+        "status": "상태",
+        "endpoint": "엔드포인트",
+        "type": "유형",
+        "data": "데이터",
+        "text": "대상"
+    },
+    "links": {
+        "endpoint": "엔드포인트"
+    },
+    "options": {
+        "status": {
+            "Active": "활성",
+            "Inactive": "비활성"
+        },
+        "type": {
+            "Find": "검색",
+            "Read": "조회",
+            "Create": "등록",
+            "Update": "수정",
+            "Delete": "삭제",
+            "Link": "연결",
+            "RecordStream": "레코드 활동 피드",
+            "CreatePost": "게시물 작성"
+        }
+    },
+    "dataFields": {
+        "entityType": "엔터티 유형",
+        "selectFields": "조회 필드",
+        "primaryFilters": "기본 필터",
+        "boolFilters": "참/거짓 필터",
+        "filterFields": "필터 필드",
+        "textFilter": "텍스트 필터",
+        "writeFields": "쓰기 필드",
+        "entityTypes": "엔터티 유형",
+        "links": "링크"
+    },
+    "messages": {
+        "featureAlreadyExists": "동일한 기능이 엔드포인트에 이미 존재합니다."
+    },
+    "strings": {
+        "alwaysIncluded": "항상 포함됨"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "클라이언트가 활동 피드에 게시물을 작성할 수 있는 엔터티 유형을 지정하세요.",
+        "recordStreamEntityTypes": "클라이언트가 활동 피드 항목을 볼 수 있는 엔터티 유형을 지정하세요.",
+        "updateWriteFields": "클라이언트가 쓸 수 있는 필드를 지정하세요.",
+        "createWriteFields": "클라이언트가 쓸 수 있는 필드를 지정하세요.\n\n기본값이 있거나 프로그램으로 계산되는 경우가 아니라면 모든 필수 필드(`*`로 표시됨)가 포함되어 있는지 확인하세요.",
+        "findSelectFields": "가져올 수 있도록 허용할 필드와 각 필드에 대한 설명(LLM용, 선택 사항)을 지정하세요.",
+        "linkLinks": "클라이언트가 레코드를 연결하고 연결 해제할 수 있는 링크와 각 링크에 대한 설명(LLM용, 선택 사항)을 지정하세요."
+    }
+}

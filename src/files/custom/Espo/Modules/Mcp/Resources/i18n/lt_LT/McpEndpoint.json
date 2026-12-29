@@ -1,0 +1,26 @@
+{
+    "labels": {
+        "Create McpEndpoint": "Sukurti MCP galinį tašką"
+    },
+    "fields": {
+        "status": "Būklė",
+        "slug": "URL trumpinys",
+        "url": "Galinio taško URL",
+        "publicDescription": "Viešas aprašymas"
+    },
+    "links": {
+        "features": "Funkcijos",
+        "users": "Vartotojai"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktyvus",
+            "Inactive": "Neaktyvus"
+        }
+    },
+    "tooltips": {
+        "publicDescription": "MCP klientams matomas aprašymas.",
+        "actions": "Šiam galiniam taškui galimi veiksmai.",
+        "slug": "Nustato galinio taško URL kelią. Turi prasidėti mažąja raide ir būti sudarytas tik iš raidžių (be diakritinių ženklų) ir skaitmenų. Pavyzdžiai: `sales`, `support`."
+    }
+}

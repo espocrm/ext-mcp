@@ -1,0 +1,26 @@
+{
+    "labels": {
+        "Create McpEndpoint": "Creëer MCP-eindpunt"
+    },
+    "fields": {
+        "status": "Status",
+        "slug": "Slug",
+        "url": "URL van eindpunt",
+        "publicDescription": "Openbare beschrijving"
+    },
+    "links": {
+        "features": "Functies",
+        "users": "Gebruikers"
+    },
+    "options": {
+        "status": {
+            "Active": "Actief",
+            "Inactive": "Inactief"
+        }
+    },
+    "tooltips": {
+        "publicDescription": "Beschrijving die zichtbaar is voor MCP-clients.",
+        "actions": "Acties die beschikbaar zijn voor dit eindpunt.",
+        "slug": "Bepaalt het URL-pad van het eindpunt. Moet beginnen met een kleine letter en mag alleen letters (zonder accenten) en cijfers bevatten. Voorbeelden: `sales`, `support`."
+    }
+}

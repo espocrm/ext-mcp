@@ -1,0 +1,26 @@
+{
+    "labels": {
+        "Create McpEndpoint": "Opprett MCP-endepunkt"
+    },
+    "fields": {
+        "status": "Status",
+        "slug": "Slug",
+        "url": "Endepunkt-URL",
+        "publicDescription": "Offentlig beskrivelse"
+    },
+    "links": {
+        "features": "Funksjoner",
+        "users": "Brukere"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiv",
+            "Inactive": "Inaktiv"
+        }
+    },
+    "tooltips": {
+        "publicDescription": "Beskrivelse som er synlig for MCP-klienter.",
+        "actions": "Handlinger som er tilgjengelige for dette endepunktet.",
+        "slug": "Definerer URL-stien til endepunktet. Må starte med en liten bokstav og kan bare inneholde bokstaver (a-z) og sifre. Eksempler: `sales`, `support`."
+    }
+}

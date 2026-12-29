@@ -1,0 +1,26 @@
+{
+    "labels": {
+        "Create McpEndpoint": "Opret MCP-endpoint"
+    },
+    "fields": {
+        "status": "Status",
+        "slug": "Slug",
+        "url": "Endpoint-URL",
+        "publicDescription": "Offentlig beskrivelse"
+    },
+    "links": {
+        "features": "Funktioner",
+        "users": "Brugere"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiv",
+            "Inactive": "Inaktiv"
+        }
+    },
+    "tooltips": {
+        "publicDescription": "Beskrivelse, der vises for MCP-klienter.",
+        "actions": "Handlinger, der er tilgængelige for dette endpoint.",
+        "slug": "Definerer endpointets URL-sti. Skal starte med et lille bogstav og må kun indeholde bogstaver (a-z) og cifre. Eksempler: `sales`, `support`."
+    }
+}

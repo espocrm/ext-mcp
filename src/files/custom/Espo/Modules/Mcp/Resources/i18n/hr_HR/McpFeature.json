@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "Kreiraj funkciju"
+    },
+    "fields": {
+        "status": "Status",
+        "endpoint": "Krajnja točka",
+        "type": "Vrsta",
+        "data": "Podaci",
+        "text": "Meta"
+    },
+    "links": {
+        "endpoint": "Krajnja točka"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktivan",
+            "Inactive": "Neaktivan"
+        },
+        "type": {
+            "Find": "Pretraživanje",
+            "Read": "Čitanje",
+            "Create": "Kreiranje",
+            "Update": "Ažuriranje",
+            "Delete": "Brisanje",
+            "Link": "Povezivanje",
+            "RecordStream": "Tok vijesti zapisa",
+            "CreatePost": "Kreiranje objave"
+        }
+    },
+    "dataFields": {
+        "entityType": "Vrsta entiteta",
+        "selectFields": "Polja za dohvaćanje",
+        "primaryFilters": "Primarni filteri",
+        "boolFilters": "Logički filteri",
+        "filterFields": "Polja za filtriranje",
+        "textFilter": "Tekstualni filter",
+        "writeFields": "Polja za pisanje",
+        "entityTypes": "Vrste entiteta",
+        "links": "Poveznice"
+    },
+    "messages": {
+        "featureAlreadyExists": "Ista funkcija već postoji u krajnjoj točki."
+    },
+    "strings": {
+        "alwaysIncluded": "Uvijek uključeno"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "Navedite vrste entiteta u čijem toku vijesti klijent može kreirati objave.",
+        "recordStreamEntityTypes": "Navedite vrste entiteta čiji tok vijesti klijent može pregledavati.",
+        "updateWriteFields": "Navedite u koja polja klijent smije pisati.",
+        "createWriteFields": "Navedite u koja polja klijent smije pisati.\n\nProvjerite jesu li uključena sva obavezna polja (označena s `*`), osim ako imaju zadane vrijednosti ili se izračunavaju programski.",
+        "findSelectFields": "Navedite koja je polja dopušteno dohvaćati i neobavezan opis (za LLM) za svako polje.",
+        "linkLinks": "Navedite putem kojih poveznica klijent smije povezivati zapise i uklanjati njihove veze te neobavezan opis (za LLM) za svaku poveznicu."
+    }
+}

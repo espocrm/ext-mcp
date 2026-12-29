@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "Buat Fitur"
+    },
+    "fields": {
+        "status": "Status",
+        "endpoint": "Endpoint",
+        "type": "Jenis",
+        "data": "Data",
+        "text": "Target"
+    },
+    "links": {
+        "endpoint": "Endpoint"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktif",
+            "Inactive": "Tidak Aktif"
+        },
+        "type": {
+            "Find": "Cari",
+            "Read": "Baca",
+            "Create": "Buat",
+            "Update": "Perbarui",
+            "Delete": "Hapus",
+            "Link": "Tautkan",
+            "RecordStream": "Aliran Catatan",
+            "CreatePost": "Buat Postingan"
+        }
+    },
+    "dataFields": {
+        "entityType": "Jenis Entitas",
+        "selectFields": "Kolom yang Diambil",
+        "primaryFilters": "Filter Utama",
+        "boolFilters": "Filter Boolean",
+        "filterFields": "Kolom Filter",
+        "textFilter": "Filter Teks",
+        "writeFields": "Kolom yang Ditulis",
+        "entityTypes": "Jenis Entitas",
+        "links": "Tautan"
+    },
+    "messages": {
+        "featureAlreadyExists": "Fitur yang sama sudah ada di endpoint ini."
+    },
+    "strings": {
+        "alwaysIncluded": "Selalu disertakan"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "Tentukan jenis entitas tempat klien dapat membuat postingan aliran.",
+        "recordStreamEntityTypes": "Tentukan jenis entitas yang entri alirannya dapat dilihat klien.",
+        "updateWriteFields": "Tentukan kolom mana yang boleh ditulis oleh klien.",
+        "createWriteFields": "Tentukan kolom mana yang boleh ditulis oleh klien.\n\nPastikan semua kolom wajib (ditandai dengan `*`) disertakan, kecuali jika memiliki nilai default atau dihitung secara terprogram.",
+        "findSelectFields": "Tentukan kolom mana yang boleh diambil dan deskripsi opsional (untuk LLM) bagi setiap kolom.",
+        "linkLinks": "Tentukan tautan mana yang boleh digunakan klien untuk menghubungkan dan memutuskan hubungan catatan, serta deskripsi opsional (untuk LLM) bagi setiap tautan."
+    }
+}

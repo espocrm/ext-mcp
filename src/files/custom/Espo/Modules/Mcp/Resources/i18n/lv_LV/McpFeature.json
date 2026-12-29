@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "Izveidot funkciju"
+    },
+    "fields": {
+        "status": "Stāvoklis",
+        "endpoint": "Galapunkts",
+        "type": "Tips",
+        "data": "Dati",
+        "text": "Mērķis"
+    },
+    "links": {
+        "endpoint": "Galapunkts"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktīvs",
+            "Inactive": "Neaktīvs"
+        },
+        "type": {
+            "Find": "Meklēt",
+            "Read": "Lasīt",
+            "Create": "Izveidot",
+            "Update": "Atjaunināt",
+            "Delete": "Izdzēst",
+            "Link": "Sasaistīt",
+            "RecordStream": "Ieraksta straume",
+            "CreatePost": "Izveidot publicējumu"
+        }
+    },
+    "dataFields": {
+        "entityType": "Vienības tips",
+        "selectFields": "Izgūstamie lauki",
+        "primaryFilters": "Primārie filtri",
+        "boolFilters": "Būla filtri",
+        "filterFields": "Filtrēšanas lauki",
+        "textFilter": "Teksta filtrs",
+        "writeFields": "Rakstāmie lauki",
+        "entityTypes": "Vienību tipi",
+        "links": "Saites"
+    },
+    "messages": {
+        "featureAlreadyExists": "Tāda pati funkcija galapunktā jau pastāv."
+    },
+    "strings": {
+        "alwaysIncluded": "Vienmēr iekļauts"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "Norādiet vienību tipus, kuru straumē klients var izveidot publicējumus.",
+        "recordStreamEntityTypes": "Norādiet vienību tipus, kuru straumes ierakstus klients var skatīt.",
+        "updateWriteFields": "Norādiet, kuros laukos klientam ir atļauts rakstīt.",
+        "createWriteFields": "Norādiet, kuros laukos klientam ir atļauts rakstīt.\n\nPārliecinieties, ka ir iekļauti visi obligātie lauki (atzīmēti ar `*`), ja vien tiem nav noklusējuma vērtību vai tie netiek aprēķināti programmatiski.",
+        "findSelectFields": "Norādiet, kurus laukus ir atļauts izgūt, un neobligātu aprakstu (LLM vajadzībām) katram laukam.",
+        "linkLinks": "Norādiet, caur kurām saitēm klientam ir atļauts sasaistīt un atsaistīt ierakstus, un neobligātu aprakstu (LLM vajadzībām) katrai saitei."
+    }
+}

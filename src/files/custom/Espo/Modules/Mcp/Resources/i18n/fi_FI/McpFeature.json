@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "Luo toiminto"
+    },
+    "fields": {
+        "status": "Tila",
+        "endpoint": "Päätepiste",
+        "type": "Tyyppi",
+        "data": "Tiedot",
+        "text": "Kohde"
+    },
+    "links": {
+        "endpoint": "Päätepiste"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiivinen",
+            "Inactive": "Ei aktiivinen"
+        },
+        "type": {
+            "Find": "Haku",
+            "Read": "Luku",
+            "Create": "Luonti",
+            "Update": "Päivitys",
+            "Delete": "Poisto",
+            "Link": "Linkitys",
+            "RecordStream": "Tietueen tapahtumavirta",
+            "CreatePost": "Julkaisun luonti"
+        }
+    },
+    "dataFields": {
+        "entityType": "Entiteettityyppi",
+        "selectFields": "Haettavat kentät",
+        "primaryFilters": "Ensisijaiset suodattimet",
+        "boolFilters": "Totuusarvosuodattimet",
+        "filterFields": "Suodatuskentät",
+        "textFilter": "Tekstisuodatin",
+        "writeFields": "Kirjoitettavat kentät",
+        "entityTypes": "Entiteettityypit",
+        "links": "Linkit"
+    },
+    "messages": {
+        "featureAlreadyExists": "Sama toiminto on jo päätepisteessä."
+    },
+    "strings": {
+        "alwaysIncluded": "Aina mukana"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "Määritä entiteettityypit, joiden tapahtumavirtaan asiakasohjelma voi luoda julkaisuja.",
+        "recordStreamEntityTypes": "Määritä entiteettityypit, joiden tapahtumavirran merkintöjä asiakasohjelma voi tarkastella.",
+        "updateWriteFields": "Määritä, mihin kenttiin asiakasohjelma saa kirjoittaa.",
+        "createWriteFields": "Määritä, mihin kenttiin asiakasohjelma saa kirjoittaa.\n\nVarmista, että kaikki pakolliset kentät (merkitty merkillä `*`) ovat mukana, ellei niillä ole oletusarvoja tai ellei niitä lasketa ohjelmallisesti.",
+        "findSelectFields": "Määritä, mitä kenttiä saa hakea, ja halutessasi kuvaus (LLM:ää varten) kullekin kentälle.",
+        "linkLinks": "Määritä, minkä linkkien kautta asiakasohjelma saa yhdistää tietueita ja poistaa yhteyksiä, ja halutessasi kuvaus (LLM:ää varten) kullekin linkille."
+    }
+}

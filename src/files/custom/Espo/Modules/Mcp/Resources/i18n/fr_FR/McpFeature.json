@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "Créer une fonctionnalité"
+    },
+    "fields": {
+        "status": "Statut",
+        "endpoint": "Point final",
+        "type": "Type",
+        "data": "Données",
+        "text": "Cible"
+    },
+    "links": {
+        "endpoint": "Point final"
+    },
+    "options": {
+        "status": {
+            "Active": "Actif",
+            "Inactive": "Inactif"
+        },
+        "type": {
+            "Find": "Rechercher",
+            "Read": "Lire",
+            "Create": "Créer",
+            "Update": "Mettre à jour",
+            "Delete": "Supprimer",
+            "Link": "Lier",
+            "RecordStream": "Flux de l'enregistrement",
+            "CreatePost": "Créer une publication"
+        }
+    },
+    "dataFields": {
+        "entityType": "Type d'entité",
+        "selectFields": "Champs à récupérer",
+        "primaryFilters": "Filtres primaires",
+        "boolFilters": "Filtres booléens",
+        "filterFields": "Champs de filtre",
+        "textFilter": "Filtre de texte",
+        "writeFields": "Champs modifiables",
+        "entityTypes": "Types d'entités",
+        "links": "Liens"
+    },
+    "messages": {
+        "featureAlreadyExists": "La même fonctionnalité existe déjà dans le point final."
+    },
+    "strings": {
+        "alwaysIncluded": "Toujours inclus"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "Indiquez les types d'entités dans le flux desquels le client peut créer des publications.",
+        "recordStreamEntityTypes": "Indiquez les types d'entités dont le client peut consulter le flux.",
+        "updateWriteFields": "Indiquez les champs que le client est autorisé à renseigner.",
+        "createWriteFields": "Indiquez les champs que le client est autorisé à renseigner.\n\nAssurez-vous que tous les champs obligatoires (marqués d'un `*`) sont inclus, sauf s'ils ont des valeurs par défaut ou sont calculés par programmation.",
+        "findSelectFields": "Indiquez les champs dont la récupération est autorisée et, facultativement, une description (pour le LLM) de chaque champ.",
+        "linkLinks": "Indiquez les liens par lesquels le client est autorisé à lier et délier des enregistrements et, facultativement, une description (pour le LLM) de chaque lien."
+    }
+}

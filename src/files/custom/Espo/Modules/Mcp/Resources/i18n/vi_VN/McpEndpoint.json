@@ -1,0 +1,26 @@
+{
+    "labels": {
+        "Create McpEndpoint": "Tạo điểm cuối MCP"
+    },
+    "fields": {
+        "status": "Trạng thái",
+        "slug": "Slug",
+        "url": "URL điểm cuối",
+        "publicDescription": "Mô tả công khai"
+    },
+    "links": {
+        "features": "Tính năng",
+        "users": "Người dùng"
+    },
+    "options": {
+        "status": {
+            "Active": "Đang hoạt động",
+            "Inactive": "Không hoạt động"
+        }
+    },
+    "tooltips": {
+        "publicDescription": "Mô tả hiển thị cho các ứng dụng khách MCP.",
+        "actions": "Các hành động khả dụng cho điểm cuối này.",
+        "slug": "Xác định đường dẫn URL của điểm cuối. Phải bắt đầu bằng chữ cái thường và chỉ chứa chữ cái không dấu và chữ số. Ví dụ: `sales`, `support`."
+    }
+}

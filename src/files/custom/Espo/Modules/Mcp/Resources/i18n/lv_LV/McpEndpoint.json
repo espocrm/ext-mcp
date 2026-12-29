@@ -1,0 +1,26 @@
+{
+    "labels": {
+        "Create McpEndpoint": "Izveidot MCP galapunktu"
+    },
+    "fields": {
+        "status": "Stāvoklis",
+        "slug": "URL identifikators",
+        "url": "Galapunkta URL",
+        "publicDescription": "Publiskais apraksts"
+    },
+    "links": {
+        "features": "Funkcijas",
+        "users": "Lietotāji"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktīvs",
+            "Inactive": "Neaktīvs"
+        }
+    },
+    "tooltips": {
+        "publicDescription": "Apraksts, kas redzams MCP klientiem.",
+        "actions": "Šim galapunktam pieejamās darbības.",
+        "slug": "Nosaka galapunkta URL ceļu. Jāsākas ar mazo burtu un jāsatur tikai burti (bez diakritiskajām zīmēm) un cipari. Piemēri: `sales`, `support`."
+    }
+}

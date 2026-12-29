@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "Opprett funksjon"
+    },
+    "fields": {
+        "status": "Status",
+        "endpoint": "Endepunkt",
+        "type": "Type",
+        "data": "Data",
+        "text": "Mål"
+    },
+    "links": {
+        "endpoint": "Endepunkt"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiv",
+            "Inactive": "Inaktiv"
+        },
+        "type": {
+            "Find": "Finn",
+            "Read": "Les",
+            "Create": "Opprett",
+            "Update": "Oppdater",
+            "Delete": "Slett",
+            "Link": "Koble",
+            "RecordStream": "Postens strøm",
+            "CreatePost": "Opprett innlegg"
+        }
+    },
+    "dataFields": {
+        "entityType": "Enhetstype",
+        "selectFields": "Felt som kan hentes",
+        "primaryFilters": "Primærfiltre",
+        "boolFilters": "Boolske filtre",
+        "filterFields": "Filterfelt",
+        "textFilter": "Tekstfilter",
+        "writeFields": "Skrivbare felt",
+        "entityTypes": "Enhetstyper",
+        "links": "Lenker"
+    },
+    "messages": {
+        "featureAlreadyExists": "Den samme funksjonen finnes allerede i endepunktet."
+    },
+    "strings": {
+        "alwaysIncluded": "Alltid inkludert"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "Angi enhetstypene der klienten kan opprette innlegg i strømmen.",
+        "recordStreamEntityTypes": "Angi enhetstypene der klienten kan se oppføringer i strømmen.",
+        "updateWriteFields": "Angi hvilke felt klienten har lov til å skrive til.",
+        "createWriteFields": "Angi hvilke felt klienten har lov til å skrive til.\n\nSørg for at alle påkrevde felt (merket med `*`) er inkludert, med mindre de har standardverdier eller beregnes programmatisk.",
+        "findSelectFields": "Angi hvilke felt det er tillatt å hente, og en valgfri beskrivelse (for LLM) for hvert felt.",
+        "linkLinks": "Angi hvilke lenker klienten har lov til å bruke for å koble poster sammen og fra hverandre, og en valgfri beskrivelse (for LLM) for hver lenke."
+    }
+}

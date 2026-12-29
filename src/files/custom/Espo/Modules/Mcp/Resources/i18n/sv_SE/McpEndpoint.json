@@ -1,0 +1,26 @@
+{
+    "labels": {
+        "Create McpEndpoint": "Skapa MCP-slutpunkt"
+    },
+    "fields": {
+        "status": "Status",
+        "slug": "Slug",
+        "url": "Slutpunkts-URL",
+        "publicDescription": "Offentlig beskrivning"
+    },
+    "links": {
+        "features": "Funktioner",
+        "users": "Användare"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiv",
+            "Inactive": "Inaktiv"
+        }
+    },
+    "tooltips": {
+        "publicDescription": "Beskrivning som visas för MCP-klienter.",
+        "actions": "Åtgärder som är tillgängliga för den här slutpunkten.",
+        "slug": "Definierar slutpunktens URL-sökväg. Måste börja med en liten bokstav och får endast innehålla bokstäver (a-z) och siffror. Exempel: `sales`, `support`."
+    }
+}

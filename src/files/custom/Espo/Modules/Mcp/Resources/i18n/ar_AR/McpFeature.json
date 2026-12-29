@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "إنشاء ميزة"
+    },
+    "fields": {
+        "status": "الحالة",
+        "endpoint": "نقطة النهاية",
+        "type": "النوع",
+        "data": "البيانات",
+        "text": "الهدف"
+    },
+    "links": {
+        "endpoint": "نقطة النهاية"
+    },
+    "options": {
+        "status": {
+            "Active": "نشط",
+            "Inactive": "غير نشط"
+        },
+        "type": {
+            "Find": "بحث",
+            "Read": "قراءة",
+            "Create": "إنشاء",
+            "Update": "تحديث",
+            "Delete": "حذف",
+            "Link": "ربط",
+            "RecordStream": "أحداث السجل",
+            "CreatePost": "إنشاء منشور"
+        }
+    },
+    "dataFields": {
+        "entityType": "نوع الكيان",
+        "selectFields": "حقول الجلب",
+        "primaryFilters": "الفلاتر الأساسية",
+        "boolFilters": "الفلاتر المنطقية",
+        "filterFields": "حقول التصفية",
+        "textFilter": "فلتر النص",
+        "writeFields": "حقول الكتابة",
+        "entityTypes": "أنواع الكيانات",
+        "links": "الروابط"
+    },
+    "messages": {
+        "featureAlreadyExists": "الميزة نفسها موجودة بالفعل في نقطة النهاية."
+    },
+    "strings": {
+        "alwaysIncluded": "مُضمَّن دائمًا"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "حدد أنواع الكيانات التي يمكن للعميل إنشاء منشورات في أحداثها.",
+        "recordStreamEntityTypes": "حدد أنواع الكيانات التي يمكن للعميل عرض أحداث سجلاتها.",
+        "updateWriteFields": "حدد الحقول التي يُسمح للعميل بالكتابة فيها.",
+        "createWriteFields": "حدد الحقول التي يُسمح للعميل بالكتابة فيها.\n\nتأكد من تضمين جميع الحقول المطلوبة (المميزة بعلامة `*`)، ما لم تكن لها قيم افتراضية أو تُحسب برمجيًا.",
+        "findSelectFields": "حدد الحقول المسموح بجلبها، مع وصف اختياري (لنموذج LLM) لكل حقل.",
+        "linkLinks": "حدد الروابط التي يُسمح للعميل بربط السجلات وفك ربطها من خلالها، مع وصف اختياري (لنموذج LLM) لكل رابط."
+    }
+}

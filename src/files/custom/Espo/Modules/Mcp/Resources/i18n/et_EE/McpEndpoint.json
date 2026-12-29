@@ -1,0 +1,26 @@
+{
+    "labels": {
+        "Create McpEndpoint": "Loo MCP lõpp-punkt"
+    },
+    "fields": {
+        "status": "Olek",
+        "slug": "Lühinimi",
+        "url": "Lõpp-punkti URL",
+        "publicDescription": "Avalik kirjeldus"
+    },
+    "links": {
+        "features": "Funktsioonid",
+        "users": "Kasutajad"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiivne",
+            "Inactive": "Mitteaktiivne"
+        }
+    },
+    "tooltips": {
+        "publicDescription": "MCP klientidele nähtav kirjeldus.",
+        "actions": "Selle lõpp-punkti jaoks saadaolevad toimingud.",
+        "slug": "Määrab lõpp-punkti URL-i tee. Peab algama väiketähega ning sisaldama ainult tähti (täpitähtedeta) ja numbreid. Näited: `sales`, `support`."
+    }
+}

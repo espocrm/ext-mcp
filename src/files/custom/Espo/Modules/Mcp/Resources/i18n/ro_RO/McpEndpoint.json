@@ -1,0 +1,26 @@
+{
+    "labels": {
+        "Create McpEndpoint": "Creează endpoint MCP"
+    },
+    "fields": {
+        "status": "Stare",
+        "slug": "Slug",
+        "url": "URL endpoint",
+        "publicDescription": "Descriere publică"
+    },
+    "links": {
+        "features": "Funcționalități",
+        "users": "Utilizatori"
+    },
+    "options": {
+        "status": {
+            "Active": "Activ",
+            "Inactive": "Inactiv"
+        }
+    },
+    "tooltips": {
+        "publicDescription": "Descriere vizibilă pentru clienții MCP.",
+        "actions": "Acțiuni disponibile pentru acest endpoint.",
+        "slug": "Definește calea URL a endpointului. Trebuie să înceapă cu o literă mică și să conțină doar litere (fără diacritice) și cifre. Exemple: `sales`, `support`."
+    }
+}

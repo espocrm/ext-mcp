@@ -1,0 +1,26 @@
+{
+    "labels": {
+        "Create McpEndpoint": "创建 MCP 端点"
+    },
+    "fields": {
+        "status": "状态",
+        "slug": "URL 标识",
+        "url": "端点 URL",
+        "publicDescription": "公开描述"
+    },
+    "links": {
+        "features": "功能",
+        "users": "用户"
+    },
+    "options": {
+        "status": {
+            "Active": "启用",
+            "Inactive": "未启用"
+        }
+    },
+    "tooltips": {
+        "publicDescription": "向 MCP 客户端公开的描述。",
+        "actions": "此端点可用的操作。",
+        "slug": "定义端点的 URL 路径。必须以小写英文字母开头，且只能包含英文字母和数字。示例：`sales`、`support`。"
+    }
+}

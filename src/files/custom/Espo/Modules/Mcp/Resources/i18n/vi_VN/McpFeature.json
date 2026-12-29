@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "Tạo tính năng"
+    },
+    "fields": {
+        "status": "Trạng thái",
+        "endpoint": "Điểm cuối",
+        "type": "Loại",
+        "data": "Dữ liệu",
+        "text": "Đối tượng"
+    },
+    "links": {
+        "endpoint": "Điểm cuối"
+    },
+    "options": {
+        "status": {
+            "Active": "Đang hoạt động",
+            "Inactive": "Không hoạt động"
+        },
+        "type": {
+            "Find": "Tìm kiếm",
+            "Read": "Đọc",
+            "Create": "Tạo",
+            "Update": "Cập nhật",
+            "Delete": "Xóa",
+            "Link": "Liên kết",
+            "RecordStream": "Luồng cập nhật của bản ghi",
+            "CreatePost": "Tạo bài viết"
+        }
+    },
+    "dataFields": {
+        "entityType": "Loại thực thể",
+        "selectFields": "Trường truy xuất",
+        "primaryFilters": "Bộ lọc chính",
+        "boolFilters": "Bộ lọc luận lý",
+        "filterFields": "Trường lọc",
+        "textFilter": "Bộ lọc văn bản",
+        "writeFields": "Trường được ghi",
+        "entityTypes": "Loại thực thể",
+        "links": "Liên kết"
+    },
+    "messages": {
+        "featureAlreadyExists": "Tính năng này đã tồn tại trong điểm cuối."
+    },
+    "strings": {
+        "alwaysIncluded": "Luôn bao gồm"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "Chỉ định các loại thực thể mà ứng dụng khách có thể tạo bài viết trong luồng cập nhật.",
+        "recordStreamEntityTypes": "Chỉ định các loại thực thể mà ứng dụng khách có thể xem các mục trong luồng cập nhật.",
+        "updateWriteFields": "Chỉ định những trường mà ứng dụng khách được phép ghi.",
+        "createWriteFields": "Chỉ định những trường mà ứng dụng khách được phép ghi.\n\nĐảm bảo bao gồm tất cả các trường bắt buộc (được đánh dấu `*`), trừ khi chúng có giá trị mặc định hoặc được tính toán bằng chương trình.",
+        "findSelectFields": "Chỉ định những trường được phép truy xuất và mô tả tùy chọn (dành cho LLM) cho từng trường.",
+        "linkLinks": "Chỉ định những liên kết mà qua đó ứng dụng khách được phép liên kết và hủy liên kết các bản ghi, cùng mô tả tùy chọn (dành cho LLM) cho từng liên kết."
+    }
+}

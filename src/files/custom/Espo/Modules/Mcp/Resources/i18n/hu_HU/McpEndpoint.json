@@ -1,0 +1,26 @@
+{
+    "labels": {
+        "Create McpEndpoint": "MCP-végpont létrehozása"
+    },
+    "fields": {
+        "status": "Állapot",
+        "slug": "URL-azonosító",
+        "url": "Végpont URL-címe",
+        "publicDescription": "Nyilvános leírás"
+    },
+    "links": {
+        "features": "Funkciók",
+        "users": "Felhasználók"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktív",
+            "Inactive": "Inaktív"
+        }
+    },
+    "tooltips": {
+        "publicDescription": "Az MCP-kliensek számára látható leírás.",
+        "actions": "A végponthoz elérhető műveletek.",
+        "slug": "Meghatározza a végpont URL-útvonalát. Kisbetűvel kell kezdődnie, és csak ékezet nélküli betűket és számjegyeket tartalmazhat. Példák: `sales`, `support`."
+    }
+}

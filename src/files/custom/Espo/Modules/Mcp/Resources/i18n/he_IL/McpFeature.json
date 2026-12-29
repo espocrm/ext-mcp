@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "יצירת יכולת"
+    },
+    "fields": {
+        "status": "סטטוס",
+        "endpoint": "נקודת קצה",
+        "type": "סוג",
+        "data": "נתונים",
+        "text": "יעד"
+    },
+    "links": {
+        "endpoint": "נקודת קצה"
+    },
+    "options": {
+        "status": {
+            "Active": "פעיל",
+            "Inactive": "לא פעיל"
+        },
+        "type": {
+            "Find": "חיפוש",
+            "Read": "קריאה",
+            "Create": "יצירה",
+            "Update": "עדכון",
+            "Delete": "מחיקה",
+            "Link": "קישור",
+            "RecordStream": "זרם פעילות של רשומה",
+            "CreatePost": "יצירת פוסט"
+        }
+    },
+    "dataFields": {
+        "entityType": "סוג ישות",
+        "selectFields": "שדות לשליפה",
+        "primaryFilters": "מסננים ראשיים",
+        "boolFilters": "מסננים בוליאניים",
+        "filterFields": "שדות סינון",
+        "textFilter": "מסנן טקסט",
+        "writeFields": "שדות לכתיבה",
+        "entityTypes": "סוגי ישויות",
+        "links": "קישורים"
+    },
+    "messages": {
+        "featureAlreadyExists": "אותה יכולת כבר קיימת בנקודת הקצה."
+    },
+    "strings": {
+        "alwaysIncluded": "כלול תמיד"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "ציין את סוגי הישויות שבזרם הפעילות שלהן הלקוח יכול ליצור פוסטים.",
+        "recordStreamEntityTypes": "ציין את סוגי הישויות שאת זרם הפעילות שלהן הלקוח יכול לראות.",
+        "updateWriteFields": "ציין לאילו שדות הלקוח רשאי לכתוב.",
+        "createWriteFields": "ציין לאילו שדות הלקוח רשאי לכתוב.\n\nודא שכל שדות החובה (המסומנים ב-`*`) כלולים, אלא אם יש להם ערכי ברירת מחדל או שהם מחושבים באופן תכנותי.",
+        "findSelectFields": "ציין אילו שדות מותר לשלוף, ותיאור אופציונלי (עבור LLM) לכל שדה.",
+        "linkLinks": "ציין דרך אילו קישורים הלקוח רשאי לקשר רשומות ולבטל את הקשר ביניהן, ותיאור אופציונלי (עבור LLM) לכל קישור."
+    }
+}

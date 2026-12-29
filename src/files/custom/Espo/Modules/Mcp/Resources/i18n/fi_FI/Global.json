@@ -1,0 +1,12 @@
+{
+    "scopeNames": {
+        "McpEndpoint": "MCP-päätepiste",
+        "McpFeature": "MCP-toiminto",
+        "Mcp": "MCP"
+    },
+    "scopeNamesPlural": {
+        "McpEndpoint": "MCP-päätepisteet",
+        "McpFeature": "MCP-toiminnot",
+        "Mcp": "MCP"
+    }
+}

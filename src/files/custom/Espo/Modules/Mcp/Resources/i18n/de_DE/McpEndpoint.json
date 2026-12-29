@@ -1,0 +1,26 @@
+{
+    "labels": {
+        "Create McpEndpoint": "MCP-Endpunkt erstellen"
+    },
+    "fields": {
+        "status": "Status",
+        "slug": "Slug",
+        "url": "Endpunkt-URL",
+        "publicDescription": "Öffentliche Beschreibung"
+    },
+    "links": {
+        "features": "Funktionen",
+        "users": "Benutzer"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiv",
+            "Inactive": "Inaktiv"
+        }
+    },
+    "tooltips": {
+        "publicDescription": "Beschreibung, die für MCP-Clients sichtbar ist.",
+        "actions": "Für diesen Endpunkt verfügbare Aktionen.",
+        "slug": "Legt den URL-Pfad des Endpunkts fest. Muss mit einem Kleinbuchstaben beginnen und darf nur Buchstaben (ohne Umlaute) und Ziffern enthalten. Beispiele: `sales`, `support`."
+    }
+}

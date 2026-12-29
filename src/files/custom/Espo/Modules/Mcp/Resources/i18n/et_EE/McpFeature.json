@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "Loo funktsioon"
+    },
+    "fields": {
+        "status": "Olek",
+        "endpoint": "Lõpp-punkt",
+        "type": "Tüüp",
+        "data": "Andmed",
+        "text": "Sihtobjekt"
+    },
+    "links": {
+        "endpoint": "Lõpp-punkt"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiivne",
+            "Inactive": "Mitteaktiivne"
+        },
+        "type": {
+            "Find": "Otsimine",
+            "Read": "Lugemine",
+            "Create": "Loomine",
+            "Update": "Uuendamine",
+            "Delete": "Kustutamine",
+            "Link": "Seostamine",
+            "RecordStream": "Kirje voog",
+            "CreatePost": "Postituse loomine"
+        }
+    },
+    "dataFields": {
+        "entityType": "Olemitüüp",
+        "selectFields": "Päritavad väljad",
+        "primaryFilters": "Põhifiltrid",
+        "boolFilters": "Tõeväärtusfiltrid",
+        "filterFields": "Filtriväljad",
+        "textFilter": "Tekstifilter",
+        "writeFields": "Kirjutatavad väljad",
+        "entityTypes": "Olemitüübid",
+        "links": "Seosed"
+    },
+    "messages": {
+        "featureAlreadyExists": "Sama funktsioon on lõpp-punktis juba olemas."
+    },
+    "strings": {
+        "alwaysIncluded": "Alati kaasatud"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "Määra olemitüübid, mille voogu saab klient postitusi luua.",
+        "recordStreamEntityTypes": "Määra olemitüübid, mille voo kirjeid saab klient vaadata.",
+        "updateWriteFields": "Määra, milliseid välju on kliendil lubatud kirjutada.",
+        "createWriteFields": "Määra, milliseid välju on kliendil lubatud kirjutada.\n\nVeendu, et kaasatud on kõik kohustuslikud väljad (tähistatud märgiga `*`), välja arvatud juhul, kui neil on vaikeväärtused või need arvutatakse programmiliselt.",
+        "findSelectFields": "Määra, milliseid välju on lubatud pärida, ja soovi korral iga välja kirjeldus (LLM-i jaoks).",
+        "linkLinks": "Määra, milliste seoste kaudu on kliendil lubatud kirjeid seostada ja seoseid eemaldada, ning soovi korral iga seose kirjeldus (LLM-i jaoks)."
+    }
+}

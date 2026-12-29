@@ -1,0 +1,26 @@
+{
+    "labels": {
+        "Create McpEndpoint": "Utwórz endpoint MCP"
+    },
+    "fields": {
+        "status": "Status",
+        "slug": "Slug",
+        "url": "URL endpointu",
+        "publicDescription": "Opis publiczny"
+    },
+    "links": {
+        "features": "Funkcje",
+        "users": "Użytkownicy"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktywny",
+            "Inactive": "Nieaktywny"
+        }
+    },
+    "tooltips": {
+        "publicDescription": "Opis udostępniany klientom MCP.",
+        "actions": "Akcje dostępne dla tego endpointu.",
+        "slug": "Określa ścieżkę URL endpointu. Musi zaczynać się od małej litery i zawierać tylko litery (bez znaków diakrytycznych) i cyfry. Przykłady: `sales`, `support`."
+    }
+}

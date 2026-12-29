@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "Funktion erstellen"
+    },
+    "fields": {
+        "status": "Status",
+        "endpoint": "Endpunkt",
+        "type": "Typ",
+        "data": "Daten",
+        "text": "Ziel"
+    },
+    "links": {
+        "endpoint": "Endpunkt"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiv",
+            "Inactive": "Inaktiv"
+        },
+        "type": {
+            "Find": "Suchen",
+            "Read": "Lesen",
+            "Create": "Erstellen",
+            "Update": "Aktualisieren",
+            "Delete": "Löschen",
+            "Link": "Verknüpfen",
+            "RecordStream": "Datensatz-Ereignisse",
+            "CreatePost": "Nachricht erstellen"
+        }
+    },
+    "dataFields": {
+        "entityType": "Entitätstyp",
+        "selectFields": "Abrufbare Felder",
+        "primaryFilters": "Primäre Filter",
+        "boolFilters": "Boolesche Filter",
+        "filterFields": "Filterfelder",
+        "textFilter": "Textfilter",
+        "writeFields": "Schreibbare Felder",
+        "entityTypes": "Entitätstypen",
+        "links": "Verknüpfungen"
+    },
+    "messages": {
+        "featureAlreadyExists": "Die gleiche Funktion ist im Endpunkt bereits vorhanden."
+    },
+    "strings": {
+        "alwaysIncluded": "Immer enthalten"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "Geben Sie die Entitätstypen an, in deren Ereignissen der Client Nachrichten erstellen kann.",
+        "recordStreamEntityTypes": "Geben Sie die Entitätstypen an, deren Ereignisse der Client einsehen kann.",
+        "updateWriteFields": "Geben Sie an, welche Felder der Client schreiben darf.",
+        "createWriteFields": "Geben Sie an, welche Felder der Client schreiben darf.\n\nStellen Sie sicher, dass alle Pflichtfelder (mit `*` gekennzeichnet) enthalten sind, es sei denn, sie haben Standardwerte oder werden programmatisch berechnet.",
+        "findSelectFields": "Geben Sie an, welche Felder abgerufen werden dürfen, und optional eine Beschreibung (für das LLM) zu jedem Feld.",
+        "linkLinks": "Geben Sie an, über welche Verknüpfungen der Client Datensätze verknüpfen und Verknüpfungen lösen darf, und optional eine Beschreibung (für das LLM) zu jeder Verknüpfung."
+    }
+}

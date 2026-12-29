@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "创建功能"
+    },
+    "fields": {
+        "status": "状态",
+        "endpoint": "端点",
+        "type": "类型",
+        "data": "数据",
+        "text": "目标"
+    },
+    "links": {
+        "endpoint": "端点"
+    },
+    "options": {
+        "status": {
+            "Active": "启用",
+            "Inactive": "未启用"
+        },
+        "type": {
+            "Find": "查找",
+            "Read": "读取",
+            "Create": "创建",
+            "Update": "更新",
+            "Delete": "删除",
+            "Link": "关联",
+            "RecordStream": "记录信息流",
+            "CreatePost": "创建帖子"
+        }
+    },
+    "dataFields": {
+        "entityType": "实体类型",
+        "selectFields": "读取字段",
+        "primaryFilters": "主筛选器",
+        "boolFilters": "布尔筛选器",
+        "filterFields": "筛选字段",
+        "textFilter": "文本筛选器",
+        "writeFields": "写入字段",
+        "entityTypes": "实体类型",
+        "links": "关联"
+    },
+    "messages": {
+        "featureAlreadyExists": "该端点中已存在相同的功能。"
+    },
+    "strings": {
+        "alwaysIncluded": "始终包含"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "指定客户端可以在其信息流中创建帖子的实体类型。",
+        "recordStreamEntityTypes": "指定客户端可以查看其信息流条目的实体类型。",
+        "updateWriteFields": "指定允许客户端写入的字段。",
+        "createWriteFields": "指定允许客户端写入的字段。\n\n请确保包含所有必填字段（标有 `*`），除非这些字段有默认值或由程序计算得出。",
+        "findSelectFields": "指定允许获取的字段，并可为每个字段提供可选描述（供 LLM 使用）。",
+        "linkLinks": "指定允许客户端通过哪些关联来建立和取消记录之间的关联，并可为每个关联提供可选描述（供 LLM 使用）。"
+    }
+}

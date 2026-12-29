@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "Sukurti funkciją"
+    },
+    "fields": {
+        "status": "Būklė",
+        "endpoint": "Galinis taškas",
+        "type": "Tipas",
+        "data": "Duomenys",
+        "text": "Tikslinis objektas"
+    },
+    "links": {
+        "endpoint": "Galinis taškas"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktyvus",
+            "Inactive": "Neaktyvus"
+        },
+        "type": {
+            "Find": "Ieškoti",
+            "Read": "Skaityti",
+            "Create": "Sukurti",
+            "Update": "Atnaujinti",
+            "Delete": "Ištrinti",
+            "Link": "Susieti",
+            "RecordStream": "Įrašo srautas",
+            "CreatePost": "Sukurti pranešimą"
+        }
+    },
+    "dataFields": {
+        "entityType": "Subjekto tipas",
+        "selectFields": "Gaunami laukai",
+        "primaryFilters": "Pirminiai filtrai",
+        "boolFilters": "Loginiai filtrai",
+        "filterFields": "Filtravimo laukai",
+        "textFilter": "Teksto filtras",
+        "writeFields": "Rašomi laukai",
+        "entityTypes": "Subjektų tipai",
+        "links": "Nuorodos"
+    },
+    "messages": {
+        "featureAlreadyExists": "Tokia pati funkcija šiame galiniame taške jau yra."
+    },
+    "strings": {
+        "alwaysIncluded": "Visada įtraukta"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "Nurodykite subjektų tipus, kurių sraute klientas gali kurti pranešimus.",
+        "recordStreamEntityTypes": "Nurodykite subjektų tipus, kurių srauto įrašus klientas gali peržiūrėti.",
+        "updateWriteFields": "Nurodykite, į kuriuos laukus klientui leidžiama rašyti.",
+        "createWriteFields": "Nurodykite, į kuriuos laukus klientui leidžiama rašyti.\n\nĮsitikinkite, kad įtraukti visi privalomi laukai (pažymėti `*`), nebent jie turi numatytąsias reikšmes arba yra apskaičiuojami programiškai.",
+        "findSelectFields": "Nurodykite, kuriuos laukus leidžiama gauti, ir neprivalomą kiekvieno lauko aprašymą (skirtą LLM).",
+        "linkLinks": "Nurodykite, per kurias nuorodas klientui leidžiama susieti ir atsieti įrašus, ir neprivalomą kiekvienos nuorodos aprašymą (skirtą LLM)."
+    }
+}

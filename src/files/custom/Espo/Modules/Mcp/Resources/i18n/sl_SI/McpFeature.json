@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "Ustvari funkcijo"
+    },
+    "fields": {
+        "status": "Stanje",
+        "endpoint": "Končna točka",
+        "type": "Vrsta",
+        "data": "Podatki",
+        "text": "Cilj"
+    },
+    "links": {
+        "endpoint": "Končna točka"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiven",
+            "Inactive": "Neaktiven"
+        },
+        "type": {
+            "Find": "Poišči",
+            "Read": "Preberi",
+            "Create": "Ustvari",
+            "Update": "Posodobi",
+            "Delete": "Izbriši",
+            "Link": "Poveži",
+            "RecordStream": "Tok zapisa",
+            "CreatePost": "Ustvari objavo"
+        }
+    },
+    "dataFields": {
+        "entityType": "Vrsta entitete",
+        "selectFields": "Polja za pridobivanje",
+        "primaryFilters": "Primarni filtri",
+        "boolFilters": "Logični filtri",
+        "filterFields": "Polja za filtriranje",
+        "textFilter": "Besedilni filter",
+        "writeFields": "Polja za pisanje",
+        "entityTypes": "Vrste entitet",
+        "links": "Povezave"
+    },
+    "messages": {
+        "featureAlreadyExists": "Enaka funkcija v končni točki že obstaja."
+    },
+    "strings": {
+        "alwaysIncluded": "Vedno vključeno"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "Določite vrste entitet, v toku katerih lahko odjemalec ustvarja objave.",
+        "recordStreamEntityTypes": "Določite vrste entitet, katerih vnose v toku si lahko odjemalec ogleda.",
+        "updateWriteFields": "Določite, v katera polja sme odjemalec pisati.",
+        "createWriteFields": "Določite, v katera polja sme odjemalec pisati.\n\nPrepričajte se, da so vključena vsa obvezna polja (označena z `*`), razen če imajo privzete vrednosti ali se izračunajo programsko.",
+        "findSelectFields": "Določite, katera polja je dovoljeno pridobivati, in neobvezen opis (za LLM) za vsako polje.",
+        "linkLinks": "Določite, prek katerih povezav sme odjemalec povezovati zapise in prekinjati njihove povezave, ter neobvezen opis (za LLM) za vsako povezavo."
+    }
+}

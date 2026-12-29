@@ -1,0 +1,26 @@
+{
+    "labels": {
+        "Create McpEndpoint": "Napravi MCP krajnju tačku"
+    },
+    "fields": {
+        "status": "Status",
+        "slug": "Slug",
+        "url": "URL krajnje tačke",
+        "publicDescription": "Javni opis"
+    },
+    "links": {
+        "features": "Funkcije",
+        "users": "Korisnici"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktivan",
+            "Inactive": "Neaktivan"
+        }
+    },
+    "tooltips": {
+        "publicDescription": "Opis dostupan MCP klijentima.",
+        "actions": "Radnje dostupne za ovu krajnju tačku.",
+        "slug": "Određuje URL putanju krajnje tačke. Mora početi malim slovom i sadržati samo slova (bez dijakritičkih znakova) i cifre. Primeri: `sales`, `support`."
+    }
+}

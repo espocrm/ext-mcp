@@ -1,0 +1,26 @@
+{
+    "labels": {
+        "Create McpEndpoint": "MCP Uç Noktası Oluştur"
+    },
+    "fields": {
+        "status": "Durum",
+        "slug": "Kısa Ad",
+        "url": "Uç Nokta URL'si",
+        "publicDescription": "Herkese Açık Açıklama"
+    },
+    "links": {
+        "features": "Özellikler",
+        "users": "Kullanıcılar"
+    },
+    "options": {
+        "status": {
+            "Active": "Etkin",
+            "Inactive": "Pasif"
+        }
+    },
+    "tooltips": {
+        "publicDescription": "MCP istemcilerine sunulan açıklama.",
+        "actions": "Bu uç nokta için kullanılabilen eylemler.",
+        "slug": "Uç noktanın URL yolunu tanımlar. Küçük harfle başlamalı ve yalnızca harf (Türkçe karakterler hariç) ve rakam içermelidir. Örnekler: `sales`, `support`."
+    }
+}

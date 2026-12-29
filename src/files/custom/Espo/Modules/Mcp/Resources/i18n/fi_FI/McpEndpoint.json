@@ -1,0 +1,26 @@
+{
+    "labels": {
+        "Create McpEndpoint": "Luo MCP-päätepiste"
+    },
+    "fields": {
+        "status": "Tila",
+        "slug": "Polkutunnus",
+        "url": "Päätepisteen URL-osoite",
+        "publicDescription": "Julkinen kuvaus"
+    },
+    "links": {
+        "features": "Toiminnot",
+        "users": "Käyttäjät"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiivinen",
+            "Inactive": "Ei aktiivinen"
+        }
+    },
+    "tooltips": {
+        "publicDescription": "MCP-asiakasohjelmille näkyvä kuvaus.",
+        "actions": "Tälle päätepisteelle käytettävissä olevat toimenpiteet.",
+        "slug": "Määrittää päätepisteen URL-polun. Sen on alettava pienellä kirjaimella, ja se saa sisältää vain kirjaimia (ei ääkkösiä) ja numeroita. Esimerkkejä: `sales`, `support`."
+    }
+}

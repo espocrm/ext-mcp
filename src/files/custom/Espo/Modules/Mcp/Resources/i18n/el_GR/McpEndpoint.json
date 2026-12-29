@@ -1,0 +1,26 @@
+{
+    "labels": {
+        "Create McpEndpoint": "Δημιουργία Endpoint MCP"
+    },
+    "fields": {
+        "status": "Κατάσταση",
+        "slug": "Slug",
+        "url": "URL Endpoint",
+        "publicDescription": "Δημόσια Περιγραφή"
+    },
+    "links": {
+        "features": "Λειτουργίες",
+        "users": "Χρήστες"
+    },
+    "options": {
+        "status": {
+            "Active": "Ενεργό",
+            "Inactive": "Ανενεργό"
+        }
+    },
+    "tooltips": {
+        "publicDescription": "Περιγραφή που είναι ορατή στους πελάτες MCP.",
+        "actions": "Ενέργειες διαθέσιμες για αυτό το endpoint.",
+        "slug": "Καθορίζει τη διαδρομή URL του endpoint. Πρέπει να ξεκινά με πεζό λατινικό γράμμα και να περιέχει μόνο λατινικά γράμματα και ψηφία. Παραδείγματα: `sales`, `support`."
+    }
+}

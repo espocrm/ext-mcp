@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "Criar funcionalidade"
+    },
+    "fields": {
+        "status": "Estado",
+        "endpoint": "Endpoint",
+        "type": "Tipo",
+        "data": "Dados",
+        "text": "Alvo"
+    },
+    "links": {
+        "endpoint": "Endpoint"
+    },
+    "options": {
+        "status": {
+            "Active": "Ativo",
+            "Inactive": "Inativo"
+        },
+        "type": {
+            "Find": "Procurar",
+            "Read": "Ler",
+            "Create": "Criar",
+            "Update": "Atualizar",
+            "Delete": "Apagar",
+            "Link": "Relacionar",
+            "RecordStream": "Fluxo do registo",
+            "CreatePost": "Criar publicação"
+        }
+    },
+    "dataFields": {
+        "entityType": "Tipo de entidade",
+        "selectFields": "Campos de leitura",
+        "primaryFilters": "Filtros primários",
+        "boolFilters": "Filtros booleanos",
+        "filterFields": "Campos de filtro",
+        "textFilter": "Filtro de texto",
+        "writeFields": "Campos de escrita",
+        "entityTypes": "Tipos de entidade",
+        "links": "Links"
+    },
+    "messages": {
+        "featureAlreadyExists": "A mesma funcionalidade já existe no endpoint."
+    },
+    "strings": {
+        "alwaysIncluded": "Sempre incluído"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "Especifique os tipos de entidade em cujo fluxo o cliente pode criar publicações.",
+        "recordStreamEntityTypes": "Especifique os tipos de entidade cujo fluxo o cliente pode ver.",
+        "updateWriteFields": "Especifique em que campos o cliente pode escrever.",
+        "createWriteFields": "Especifique em que campos o cliente pode escrever.\n\nCertifique-se de que todos os campos obrigatórios (assinalados com `*`) estão incluídos, a menos que tenham valores predefinidos ou sejam calculados programaticamente.",
+        "findSelectFields": "Especifique que campos podem ser obtidos e uma descrição opcional (para o LLM) para cada campo.",
+        "linkLinks": "Especifique através de que links o cliente pode relacionar registos e remover relações e uma descrição opcional (para o LLM) para cada link."
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "scopeNames": {
+        "McpEndpoint": "MCP koncový bod",
+        "McpFeature": "MCP funkce",
+        "Mcp": "MCP"
+    },
+    "scopeNamesPlural": {
+        "McpEndpoint": "MCP koncové body",
+        "McpFeature": "MCP funkce",
+        "Mcp": "MCP"
+    }
+}

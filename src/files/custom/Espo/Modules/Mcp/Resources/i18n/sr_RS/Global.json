@@ -1,0 +1,12 @@
+{
+    "scopeNames": {
+        "McpEndpoint": "MCP krajnja tačka",
+        "McpFeature": "MCP funkcija",
+        "Mcp": "MCP"
+    },
+    "scopeNamesPlural": {
+        "McpEndpoint": "MCP krajnje tačke",
+        "McpFeature": "MCP funkcije",
+        "Mcp": "MCP"
+    }
+}

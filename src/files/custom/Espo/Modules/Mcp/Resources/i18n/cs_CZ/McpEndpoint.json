@@ -1,0 +1,26 @@
+{
+    "labels": {
+        "Create McpEndpoint": "Vytvořit MCP koncový bod"
+    },
+    "fields": {
+        "status": "Stav",
+        "slug": "Slug",
+        "url": "URL koncového bodu",
+        "publicDescription": "Veřejný popis"
+    },
+    "links": {
+        "features": "Funkce",
+        "users": "Uživatelé"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktivní",
+            "Inactive": "Neaktivní"
+        }
+    },
+    "tooltips": {
+        "publicDescription": "Popis zpřístupněný MCP klientům.",
+        "actions": "Akce dostupné pro tento koncový bod.",
+        "slug": "Určuje cestu URL koncového bodu. Musí začínat malým písmenem a obsahovat pouze písmena bez diakritiky a číslice. Příklady: `sales`, `support`."
+    }
+}

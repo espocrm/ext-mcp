@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "Utwórz funkcję"
+    },
+    "fields": {
+        "status": "Status",
+        "endpoint": "Endpoint",
+        "type": "Typ",
+        "data": "Dane",
+        "text": "Cel"
+    },
+    "links": {
+        "endpoint": "Endpoint"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktywny",
+            "Inactive": "Nieaktywny"
+        },
+        "type": {
+            "Find": "Wyszukaj",
+            "Read": "Odczytaj",
+            "Create": "Utwórz",
+            "Update": "Aktualizuj",
+            "Delete": "Usuń",
+            "Link": "Połącz",
+            "RecordStream": "Komunikator rekordu",
+            "CreatePost": "Utwórz post"
+        }
+    },
+    "dataFields": {
+        "entityType": "Typ encji",
+        "selectFields": "Pola do pobrania",
+        "primaryFilters": "Filtry główne",
+        "boolFilters": "Filtry logiczne",
+        "filterFields": "Pola filtrowania",
+        "textFilter": "Filtr tekstowy",
+        "writeFields": "Pola do zapisu",
+        "entityTypes": "Typy encji",
+        "links": "Łącza"
+    },
+    "messages": {
+        "featureAlreadyExists": "Taka sama funkcja już istnieje w tym endpoincie."
+    },
+    "strings": {
+        "alwaysIncluded": "Zawsze uwzględnione"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "Określ typy encji, w których komunikatorze klient może tworzyć posty.",
+        "recordStreamEntityTypes": "Określ typy encji, których wpisy w komunikatorze klient może przeglądać.",
+        "updateWriteFields": "Określ, które pola klient może zapisywać.",
+        "createWriteFields": "Określ, które pola klient może zapisywać.\n\nUpewnij się, że uwzględniono wszystkie wymagane pola (oznaczone `*`), chyba że mają wartości domyślne lub są obliczane programowo.",
+        "findSelectFields": "Określ, które pola można pobierać, oraz opcjonalny opis (dla LLM) każdego pola.",
+        "linkLinks": "Określ, przez które łącza klient może łączyć i odłączać rekordy, oraz opcjonalny opis (dla LLM) każdego łącza."
+    }
+}

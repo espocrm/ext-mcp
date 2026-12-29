@@ -1,0 +1,12 @@
+{
+    "scopeNames": {
+        "McpEndpoint": "MCP galinis taškas",
+        "McpFeature": "MCP funkcija",
+        "Mcp": "MCP"
+    },
+    "scopeNamesPlural": {
+        "McpEndpoint": "MCP galiniai taškai",
+        "McpFeature": "MCP funkcijos",
+        "Mcp": "MCP"
+    }
+}

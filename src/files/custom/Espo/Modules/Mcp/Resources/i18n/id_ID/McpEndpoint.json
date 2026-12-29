@@ -1,0 +1,26 @@
+{
+    "labels": {
+        "Create McpEndpoint": "Buat Endpoint MCP"
+    },
+    "fields": {
+        "status": "Status",
+        "slug": "Slug",
+        "url": "URL Endpoint",
+        "publicDescription": "Deskripsi Publik"
+    },
+    "links": {
+        "features": "Fitur",
+        "users": "Pengguna"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktif",
+            "Inactive": "Tidak Aktif"
+        }
+    },
+    "tooltips": {
+        "publicDescription": "Deskripsi yang ditampilkan kepada klien MCP.",
+        "actions": "Tindakan yang tersedia untuk endpoint ini.",
+        "slug": "Menentukan jalur URL endpoint. Harus diawali dengan huruf kecil dan hanya berisi huruf dan angka. Contoh: `sales`, `support`."
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "scopeNames": {
+        "McpEndpoint": "MCP-végpont",
+        "McpFeature": "MCP-funkció",
+        "Mcp": "MCP"
+    },
+    "scopeNamesPlural": {
+        "McpEndpoint": "MCP-végpontok",
+        "McpFeature": "MCP-funkciók",
+        "Mcp": "MCP"
+    }
+}

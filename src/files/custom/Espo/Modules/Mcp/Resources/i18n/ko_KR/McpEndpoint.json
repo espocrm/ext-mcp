@@ -1,0 +1,26 @@
+{
+    "labels": {
+        "Create McpEndpoint": "MCP 엔드포인트 등록"
+    },
+    "fields": {
+        "status": "상태",
+        "slug": "슬러그",
+        "url": "엔드포인트 URL",
+        "publicDescription": "공개 설명"
+    },
+    "links": {
+        "features": "기능",
+        "users": "사용자"
+    },
+    "options": {
+        "status": {
+            "Active": "활성",
+            "Inactive": "비활성"
+        }
+    },
+    "tooltips": {
+        "publicDescription": "MCP 클라이언트에 노출되는 설명입니다.",
+        "actions": "이 엔드포인트에서 사용할 수 있는 작업입니다.",
+        "slug": "엔드포인트의 URL 경로를 정의합니다. 영문 소문자로 시작해야 하며 영문자와 숫자만 포함해야 합니다. 예: `sales`, `support`."
+    }
+}

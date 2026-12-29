@@ -1,0 +1,26 @@
+{
+    "labels": {
+        "Create McpEndpoint": "Ustvari končno točko MCP"
+    },
+    "fields": {
+        "status": "Stanje",
+        "slug": "Slug",
+        "url": "URL končne točke",
+        "publicDescription": "Javni opis"
+    },
+    "links": {
+        "features": "Funkcije",
+        "users": "Uporabniki"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiven",
+            "Inactive": "Neaktiven"
+        }
+    },
+    "tooltips": {
+        "publicDescription": "Opis, ki je na voljo odjemalcem MCP.",
+        "actions": "Dejanja, ki so na voljo za to končno točko.",
+        "slug": "Določa pot URL končne točke. Začeti se mora z malo črko in vsebovati samo črke (brez šumnikov) in števke. Primeri: `sales`, `support`."
+    }
+}

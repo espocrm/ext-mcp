@@ -1,0 +1,26 @@
+{
+    "labels": {
+        "Create McpEndpoint": "יצירת נקודת קצה MCP"
+    },
+    "fields": {
+        "status": "סטטוס",
+        "slug": "מזהה כתובת",
+        "url": "כתובת URL של נקודת הקצה",
+        "publicDescription": "תיאור ציבורי"
+    },
+    "links": {
+        "features": "יכולות",
+        "users": "משתמשים"
+    },
+    "options": {
+        "status": {
+            "Active": "פעיל",
+            "Inactive": "לא פעיל"
+        }
+    },
+    "tooltips": {
+        "publicDescription": "תיאור הנחשף ללקוחות MCP.",
+        "actions": "הפעולות הזמינות עבור נקודת קצה זו.",
+        "slug": "מגדיר את נתיב ה-URL של נקודת הקצה. חייב להתחיל באות לטינית קטנה ולהכיל רק אותיות לטיניות וספרות. דוגמאות: `sales`, `support`."
+    }
+}

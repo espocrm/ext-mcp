@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "機能を作成"
+    },
+    "fields": {
+        "status": "状態",
+        "endpoint": "エンドポイント",
+        "type": "タイプ",
+        "data": "データ",
+        "text": "ターゲット"
+    },
+    "links": {
+        "endpoint": "エンドポイント"
+    },
+    "options": {
+        "status": {
+            "Active": "アクティブ",
+            "Inactive": "非アクティブ"
+        },
+        "type": {
+            "Find": "検索",
+            "Read": "閲覧",
+            "Create": "作成",
+            "Update": "更新",
+            "Delete": "削除",
+            "Link": "関連付け",
+            "RecordStream": "レコードのストリーム",
+            "CreatePost": "投稿を作成"
+        }
+    },
+    "dataFields": {
+        "entityType": "エンティティタイプ",
+        "selectFields": "取得フィールド",
+        "primaryFilters": "プライマリフィルター",
+        "boolFilters": "ブール値フィルター",
+        "filterFields": "フィルターフィールド",
+        "textFilter": "テキストフィルター",
+        "writeFields": "書き込みフィールド",
+        "entityTypes": "エンティティタイプ",
+        "links": "リンク"
+    },
+    "messages": {
+        "featureAlreadyExists": "同じ機能がすでにこのエンドポイントに存在します。"
+    },
+    "strings": {
+        "alwaysIncluded": "常に含まれます"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "クライアントがストリームに投稿を作成できるエンティティタイプを指定します。",
+        "recordStreamEntityTypes": "クライアントがストリームの項目を閲覧できるエンティティタイプを指定します。",
+        "updateWriteFields": "クライアントに書き込みを許可するフィールドを指定します。",
+        "createWriteFields": "クライアントに書き込みを許可するフィールドを指定します。\n\nデフォルト値があるフィールドやプログラムで計算されるフィールドを除き、すべての必須フィールド（`*` の付いたもの）が含まれていることを確認してください。",
+        "findSelectFields": "取得を許可するフィールドと、各フィールドの説明（LLM 向け、任意）を指定します。",
+        "linkLinks": "クライアントにレコードの関連付けと関連付け解除を許可するリンクと、各リンクの説明（LLM 向け、任意）を指定します。"
+    }
+}

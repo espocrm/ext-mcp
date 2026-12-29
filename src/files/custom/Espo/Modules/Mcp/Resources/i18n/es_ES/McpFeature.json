@@ -1,0 +1,56 @@
+{
+    "labels": {
+        "Create McpFeature": "Crear función"
+    },
+    "fields": {
+        "status": "Estado",
+        "endpoint": "Punto final",
+        "type": "Tipo",
+        "data": "Datos",
+        "text": "Objetivo"
+    },
+    "links": {
+        "endpoint": "Punto final"
+    },
+    "options": {
+        "status": {
+            "Active": "Activo",
+            "Inactive": "Inactivo"
+        },
+        "type": {
+            "Find": "Buscar",
+            "Read": "Leer",
+            "Create": "Crear",
+            "Update": "Actualizar",
+            "Delete": "Borrar",
+            "Link": "Vincular",
+            "RecordStream": "Historia del registro",
+            "CreatePost": "Crear entrada"
+        }
+    },
+    "dataFields": {
+        "entityType": "Tipo de entidad",
+        "selectFields": "Campos de lectura",
+        "primaryFilters": "Filtros primarios",
+        "boolFilters": "Filtros booleanos",
+        "filterFields": "Campos de filtro",
+        "textFilter": "Filtro de texto",
+        "writeFields": "Campos de escritura",
+        "entityTypes": "Tipos de entidad",
+        "links": "Enlaces"
+    },
+    "messages": {
+        "featureAlreadyExists": "La misma función ya existe en el punto final."
+    },
+    "strings": {
+        "alwaysIncluded": "Siempre incluido"
+    },
+    "tooltips": {
+        "createPostEntityTypes": "Especifique los tipos de entidad en cuya historia el cliente puede crear entradas.",
+        "recordStreamEntityTypes": "Especifique los tipos de entidad cuya historia puede ver el cliente.",
+        "updateWriteFields": "Especifique en qué campos puede escribir el cliente.",
+        "createWriteFields": "Especifique en qué campos puede escribir el cliente.\n\nAsegúrese de incluir todos los campos obligatorios (marcados con `*`), a menos que tengan valores predeterminados o se calculen mediante programación.",
+        "findSelectFields": "Especifique qué campos se permite obtener y, opcionalmente, una descripción (para el LLM) de cada campo.",
+        "linkLinks": "Especifique a través de qué enlaces puede el cliente vincular y desvincular registros y, opcionalmente, una descripción (para el LLM) de cada enlace."
+    }
+}
