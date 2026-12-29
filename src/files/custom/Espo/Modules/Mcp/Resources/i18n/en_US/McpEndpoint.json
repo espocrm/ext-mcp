@@ -21,6 +21,6 @@
     "tooltips": {
         "publicDescription": "Description exposed to MCP clients.",
         "actions": "Actions available for this endpoint.",
-        "slug": "Defines the endpoint URL path. Should start with a lower case latter and contain only letters and digits. Examples: `sales`, `support`."
+        "slug": "Defines the endpoint URL path. Should start with a lower case letter and contain only letters and digits. Examples: `sales`, `support`."
     }
 }
